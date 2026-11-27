@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "no_active_input_mutation": true,
+  "results": [
+    {
+      "part": "butt_short_v5",
+      "passed": true,
+      "checks": {
+        "pose_critical_metadata_identical": true,
+        "process_card_identical": true,
+        "process_controls_identical": true,
+        "geometry.npz": true,
+        "seam.npz": true,
+        "progress_identical": true,
+        "power_fraction_identical": true,
+        "wfs_fraction_identical": true
+      }
+    },
+    {
+      "part": "tee_weave_v5",
+      "passed": true,
+      "checks": {
+        "pose_critical_metadata_identical": true,
+        "process_card_identical": true,
+        "process_controls_identical": true,
+        "geometry.npz": true,
+        "seam.npz": true,
+        "progress_identical": true,
+        "power_fraction_identical": true,
+        "wfs_fraction_identical": true
+      }
+    },
+    {
+      "part": "curved_short_v5",
+      "passed": true,
+      "checks": {
+        "pose_critical_metadata_identical": true,
+        "process_card_identical": true,
+        "process_controls_identical": true,
+        "geometry.npz": true,
+        "seam.npz": true,
+        "progress_identical": true,
+        "power_fraction_identical": true,
+        "wfs_fraction_identical": true
+      }
+    },
+    {
+      "part": "overhead_v5",
+      "passed": true,
+      "checks": {
+        "pose_critical_metadata_identical": true,
+        "process_card_identical": true,
+        "process_controls_identical": true,
+        "geometry.npz": true,
+        "seam.npz": true,
+        "progress_identical": true,
+        "power_fraction_identical": true,
+        "wfs_fraction_identical": true
+      }
+    },
+    {
+      "part": "pipe_small_v5",
+      "passed": true,
+      "checks": {
+        "pose_critical_metadata_identical": true,
+        "process_card_identical": true,
+        "process_controls_identical": true,
+        "geometry.npz": true,
+        "seam.npz": true,
+        "progress_identical": true,
+        "power_fraction_identical": true,
+        "wfs_fraction_identical": true
+      }
+    }
+  ],
+  "source_sha256": {
+    "showcase_motion_v6.py": "66013869f0e1e04ef942a1e07d56f3a0676abd3eeb0907234d7b7012449a3c62",
+    "replan_overhead_upright_v7.py": "ec93f413cad9ab5fd03e83a28493f9bd7317ae46dd2f0cf4997b794707e3b5b8",
+    "showcase_process_controls_v7.py": "9b2a5329bd4a8c3c78b76ae24ab436540a082d70ffcacb98a3be656c110ec632"
+  },
+  "selected_registry_sha256": "a494bd850375b751d1c787e357a58245456aefd1e71df4b838ea2d2d997cde98"
+}

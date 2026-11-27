@@ -1,0 +1,4 @@
+# Versions used for the CUDA enthalpy / phase-change verification.
+numpy==1.26.4
+scipy==1.14.1
+taichi==1.7.4

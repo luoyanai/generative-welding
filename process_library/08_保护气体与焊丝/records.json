@@ -1,0 +1,428 @@
+{
+  "sources": [
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 13,
+      "note": "blend uses"
+    },
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 16,
+      "note": "deposition efficiency"
+    },
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 36,
+      "note": "mechanical minima"
+    },
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 37,
+      "note": "chemistry"
+    },
+    {
+      "publisher": "Fronius",
+      "document": "Training documentation MIG/MAG welding",
+      "url": "https://www.fronius.com/~/downloads/Perfect%20Welding/Training%20Documents/PW_TD_MIG_MAG_EN.pdf",
+      "retrieved": "2026-11-04",
+      "use": "training document; not a qualified WPS",
+      "printed_page": 44,
+      "note": "ISO 14175"
+    }
+  ],
+  "iso_14175": [
+    {
+      "group": "I1",
+      "role": "inert"
+    },
+    {
+      "group": "M11",
+      "co2_pct": [
+        0.5,
+        5
+      ],
+      "also": "0.5-5% H2 allowed",
+      "use": "stainless, less oxidizing"
+    },
+    {
+      "group": "M12",
+      "co2_pct": [
+        0.5,
+        5
+      ],
+      "use": "stainless"
+    },
+    {
+      "group": "M13",
+      "o2_pct": [
+        0.5,
+        3
+      ],
+      "use": "stainless"
+    },
+    {
+      "group": "M20",
+      "co2_pct_exclusive_min": 5,
+      "co2_pct_max": 15,
+      "use": "unalloyed and low-alloy steel; 92/8 and 90/10 sit here"
+    },
+    {
+      "group": "M21",
+      "co2_pct_exclusive_min": 15,
+      "co2_pct_max": 25,
+      "use": "unalloyed and low-alloy steel; 80/20 and 75/25 sit here"
+    },
+    {
+      "group": "C1",
+      "co2_pct": 100,
+      "use": "MAGC, unalloyed steel"
+    }
+  ],
+  "carbon_steel_blends": [
+    {
+      "gas": "100% CO2",
+      "iso": "C1",
+      "modes": [
+        "short circuit",
+        "STT"
+      ],
+      "effect": "more spatter, lower deposition efficiency"
+    },
+    {
+      "gas": "75% Ar / 25% CO2",
+      "iso": "M21",
+      "modes": [
+        "short circuit",
+        "pulse at the CO2 limit"
+      ]
+    },
+    {
+      "gas": "80% Ar / 20% CO2",
+      "iso": "M21",
+      "modes": [
+        "short circuit",
+        "STT"
+      ]
+    },
+    {
+      "gas": "82% Ar / 18% CO2",
+      "modes": [
+        "short circuit",
+        "spray limit",
+        "pulse limit"
+      ]
+    },
+    {
+      "gas": "90% Ar / 10% CO2",
+      "iso": "M20",
+      "modes": [
+        "spray",
+        "pulse"
+      ]
+    },
+    {
+      "gas": "92% Ar / 8% CO2",
+      "iso": "M20",
+      "modes": [
+        "spray",
+        "pulse"
+      ]
+    },
+    {
+      "gas": "95% Ar / 5% CO2",
+      "iso": "M11 or M12",
+      "modes": [
+        "pulse"
+      ],
+      "plate": "descaled"
+    },
+    {
+      "gas": "98% Ar / 2% O2",
+      "modes": [
+        "spray",
+        "stainless spray"
+      ]
+    }
+  ],
+  "deposition_efficiency": [
+    {
+      "mode": "short circuit, argon/CO2",
+      "fraction": ">=0.93"
+    },
+    {
+      "mode": "short circuit, 100% CO2",
+      "fraction": [
+        0.9,
+        0.93
+      ]
+    },
+    {
+      "mode": "STT",
+      "fraction": 0.98
+    },
+    {
+      "mode": "globular, 100% CO2",
+      "fraction": [
+        0.85,
+        0.88
+      ]
+    },
+    {
+      "mode": "globular, argon blend",
+      "fraction": [
+        0.88,
+        0.9
+      ]
+    },
+    {
+      "mode": "axial spray",
+      "fraction": 0.98
+    },
+    {
+      "mode": "pulsed spray",
+      "fraction": 0.98,
+      "exception": "high-speed short-arc programs can be lower because of spatter"
+    }
+  ],
+  "mechanical_minima_a518": [
+    {
+      "aws": "ER70S-2",
+      "tensile_MPa": 480,
+      "yield_MPa": 400,
+      "elongation_pct": 22,
+      "charpy_J": {
+        "at_C": -29,
+        "min": 27
+      }
+    },
+    {
+      "aws": "ER70S-3",
+      "tensile_MPa": 480,
+      "yield_MPa": 400,
+      "elongation_pct": 22,
+      "charpy_J": {
+        "at_C": -18,
+        "min": 27
+      }
+    },
+    {
+      "aws": "ER70S-4",
+      "tensile_MPa": 480,
+      "yield_MPa": 400,
+      "elongation_pct": 22,
+      "charpy_J": null
+    },
+    {
+      "aws": "ER70S-6",
+      "tensile_MPa": 480,
+      "yield_MPa": 400,
+      "elongation_pct": 22,
+      "charpy_J": {
+        "at_C": -29,
+        "min": 27
+      }
+    },
+    {
+      "aws": "ER70S-7",
+      "tensile_MPa": 480,
+      "yield_MPa": 400,
+      "elongation_pct": 22,
+      "charpy_J": {
+        "at_C": -29,
+        "min": 27
+      }
+    },
+    {
+      "aws": "E70C-3X",
+      "tensile_MPa": 480,
+      "yield_MPa": 400,
+      "elongation_pct": 22,
+      "charpy_J": {
+        "at_C": -18,
+        "min": 27
+      }
+    },
+    {
+      "aws": "E70C-6X",
+      "tensile_MPa": 480,
+      "yield_MPa": 400,
+      "elongation_pct": 22,
+      "charpy_J": {
+        "at_C": -29,
+        "min": 27
+      }
+    }
+  ],
+  "chemistry_a518_wt_pct": {
+    "reading_rule": "Figures are copied as printed. A single number is not relabelled as a maximum here, even though that is the usual AWS reading. The mechanical-property note that single values are minima does not apply to this table.",
+    "rows": [
+      {
+        "aws": "ER70S-2",
+        "C": 0.07,
+        "Mn": [
+          0.9,
+          1.4
+        ],
+        "Si": [
+          0.4,
+          0.7
+        ],
+        "S": 0.025,
+        "P": 0.035,
+        "Cu": 0.5,
+        "Ti": [
+          0.05,
+          0.15
+        ],
+        "Zr": [
+          0.02,
+          0.12
+        ],
+        "Al": [
+          0.05,
+          0.15
+        ]
+      },
+      {
+        "aws": "ER70S-3",
+        "C": [
+          0.06,
+          0.15
+        ],
+        "Mn": [
+          0.9,
+          1.4
+        ],
+        "Si": [
+          0.45,
+          0.7
+        ],
+        "S": 0.025,
+        "P": 0.035,
+        "Cu": 0.5
+      },
+      {
+        "aws": "ER70S-4",
+        "C": [
+          0.07,
+          0.15
+        ],
+        "Mn": [
+          1.0,
+          1.5
+        ],
+        "Si": [
+          0.65,
+          0.85
+        ],
+        "S": 0.025,
+        "P": 0.035,
+        "Cu": 0.5
+      },
+      {
+        "aws": "ER70S-6",
+        "C": [
+          0.07,
+          0.15
+        ],
+        "Mn": [
+          1.4,
+          1.85
+        ],
+        "Si": [
+          0.8,
+          1.15
+        ],
+        "S": 0.025,
+        "P": 0.035,
+        "Cu": 0.5
+      },
+      {
+        "aws": "ER70S-7",
+        "C": [
+          0.07,
+          0.15
+        ],
+        "Mn": [
+          1.5,
+          2.0
+        ],
+        "Si": [
+          0.5,
+          0.8
+        ],
+        "Mn_note": "Maximum Mn may exceed 2.0% if maximum C is reduced 0.01% for each extra 0.05% Mn."
+      },
+      {
+        "aws": "E70C-3X",
+        "C": 0.12,
+        "Mn": 1.75,
+        "Si": 0.9,
+        "S": 0.03,
+        "P": 0.03,
+        "Cu": 0.5,
+        "basis": "weld metal"
+      },
+      {
+        "aws": "E70C-6X",
+        "C": 0.12,
+        "Mn": 1.75,
+        "Si": 0.9,
+        "S": 0.03,
+        "P": 0.03,
+        "Cu": 0.5,
+        "basis": "weld metal"
+      }
+    ],
+    "solid_wire_residual_max_pct": {
+      "Ni": 0.15,
+      "Cr": 0.15,
+      "Mo": 0.15,
+      "V": 0.03
+    },
+    "use": {
+      "ER70S-2": "triple deoxidized; dirty plate and roots",
+      "ER70S-3": "medium Si and Mn; general single and multipass",
+      "ER70S-6": "high Si and Mn; mill scale, flatter bead, better toe wetting. SuperArc L-56 is this class."
+    }
+  },
+  "wire_diameters_mm": {
+    "solid": [
+      0.6,
+      0.8,
+      1.0,
+      1.2,
+      1.6
+    ],
+    "flux_cored": [
+      1.0,
+      1.2,
+      1.6
+    ]
+  },
+  "diameter_tolerance_in": {
+    "up_to_0.045": 0.001,
+    "0.052": 0.002,
+    "0.062": 0.002
+  }
+}

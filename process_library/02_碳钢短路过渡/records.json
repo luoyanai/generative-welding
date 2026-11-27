@@ -1,0 +1,914 @@
+{
+  "source": {
+    "publisher": "The Lincoln Electric Company",
+    "document": "Gas Metal Arc Welding Guide",
+    "document_id": "C4200",
+    "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+    "retrieved": "2026-11-04",
+    "use": "manufacturer starting guideline; not a qualified WPS",
+    "printed_page": 67
+  },
+  "gauge_note": "Thickness millimetres are the labels printed in the guide, not a separate ASTM gauge conversion. The guide calls 12 ga 3 mm.",
+  "count": 30,
+  "records": [
+    {
+      "id": "lincoln-gmaws-001",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "horizontal fillet and flat butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 0.6,
+      "thickness_label": "24 ga",
+      "wire_diameter_mm": 0.6,
+      "wfs_m_min": 2.5,
+      "current_A": 35,
+      "voltage_V": 17,
+      "travel_m_min": 0.25,
+      "arc_energy_J_per_mm_eta1": 142.8,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-002",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "horizontal fillet and flat butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 0.6,
+      "thickness_label": "24 ga",
+      "wire_diameter_mm": 0.8,
+      "wfs_m_min": 1.9,
+      "current_A": 35,
+      "voltage_V": 17,
+      "travel_m_min": 0.25,
+      "arc_energy_J_per_mm_eta1": 142.8,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-003",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "horizontal fillet and flat butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 0.9,
+      "thickness_label": "20 ga",
+      "wire_diameter_mm": 0.8,
+      "wfs_m_min": 3.2,
+      "current_A": 55,
+      "voltage_V": 18,
+      "travel_m_min": 0.35,
+      "arc_energy_J_per_mm_eta1": 169.7,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-004",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "horizontal fillet and flat butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 0.9,
+      "thickness_label": "20 ga",
+      "wire_diameter_mm": 0.9,
+      "wfs_m_min": 2.5,
+      "current_A": 80,
+      "voltage_V": 18,
+      "travel_m_min": 0.33,
+      "arc_energy_J_per_mm_eta1": 261.8,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-005",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "horizontal fillet and flat butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 1.5,
+      "thickness_label": "16 ga",
+      "wire_diameter_mm": 0.8,
+      "wfs_m_min": 4.4,
+      "current_A": 80,
+      "voltage_V": 19,
+      "travel_m_min": 0.33,
+      "arc_energy_J_per_mm_eta1": 276.4,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-006",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "horizontal fillet and flat butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 1.5,
+      "thickness_label": "16 ga",
+      "wire_diameter_mm": 0.9,
+      "wfs_m_min": 3.8,
+      "current_A": 120,
+      "voltage_V": 19,
+      "travel_m_min": 0.5,
+      "arc_energy_J_per_mm_eta1": 273.6,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-007",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "horizontal fillet and flat butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 2.0,
+      "thickness_label": "14 ga",
+      "wire_diameter_mm": 0.8,
+      "wfs_m_min": 5.7,
+      "current_A": 100,
+      "voltage_V": 20,
+      "travel_m_min": 0.45,
+      "arc_energy_J_per_mm_eta1": 266.7,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-008",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "horizontal fillet and flat butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 2.0,
+      "thickness_label": "14 ga",
+      "wire_diameter_mm": 0.9,
+      "wfs_m_min": 4.4,
+      "current_A": 130,
+      "voltage_V": 20,
+      "travel_m_min": 0.45,
+      "arc_energy_J_per_mm_eta1": 346.7,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-009",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "horizontal fillet and flat butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 3.0,
+      "thickness_label": "12 ga",
+      "wire_diameter_mm": 0.8,
+      "wfs_m_min": 7.0,
+      "current_A": 115,
+      "voltage_V": 21,
+      "travel_m_min": 0.5,
+      "arc_energy_J_per_mm_eta1": 289.8,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-010",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "horizontal fillet and flat butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 3.0,
+      "thickness_label": "12 ga",
+      "wire_diameter_mm": 0.9,
+      "wfs_m_min": 5.7,
+      "current_A": 160,
+      "voltage_V": 21,
+      "travel_m_min": 0.5,
+      "arc_energy_J_per_mm_eta1": 403.2,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-011",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "horizontal fillet and flat butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 4.0,
+      "thickness_label": "10 ga",
+      "wire_diameter_mm": 0.8,
+      "wfs_m_min": 7.6,
+      "current_A": 130,
+      "voltage_V": 22,
+      "travel_m_min": 0.43,
+      "arc_energy_J_per_mm_eta1": 399.1,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-012",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "horizontal fillet and flat butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 4.0,
+      "thickness_label": "10 ga",
+      "wire_diameter_mm": 0.9,
+      "wfs_m_min": 6.4,
+      "current_A": 175,
+      "voltage_V": 22,
+      "travel_m_min": 0.5,
+      "arc_energy_J_per_mm_eta1": 462.0,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-013",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "horizontal fillet and flat butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 4.0,
+      "thickness_label": "10 ga",
+      "wire_diameter_mm": 1.1,
+      "wfs_m_min": 3.2,
+      "current_A": 145,
+      "voltage_V": [
+        18,
+        20
+      ],
+      "travel_m_min": 0.45,
+      "arc_energy_J_per_mm_eta1": null,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-014",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "horizontal fillet and flat butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 5.0,
+      "thickness_label": "3/16 in",
+      "wire_diameter_mm": 1.1,
+      "wfs_m_min": 3.8,
+      "current_A": 165,
+      "voltage_V": [
+        19,
+        21
+      ],
+      "travel_m_min": 0.38,
+      "arc_energy_J_per_mm_eta1": null,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-015",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "horizontal fillet and flat butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 6.0,
+      "thickness_label": "1/4 in",
+      "wire_diameter_mm": 1.1,
+      "wfs_m_min": 5.0,
+      "current_A": 200,
+      "voltage_V": [
+        20,
+        22
+      ],
+      "travel_m_min": 0.33,
+      "arc_energy_J_per_mm_eta1": null,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-016",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "vertical-down fillet and square butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 0.6,
+      "thickness_label": "24 ga",
+      "wire_diameter_mm": 0.6,
+      "wfs_m_min": 2.5,
+      "current_A": 35,
+      "voltage_V": 17,
+      "travel_m_min": 0.25,
+      "arc_energy_J_per_mm_eta1": 142.8,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-017",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "vertical-down fillet and square butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 0.6,
+      "thickness_label": "24 ga",
+      "wire_diameter_mm": 0.8,
+      "wfs_m_min": 1.9,
+      "current_A": 35,
+      "voltage_V": 17,
+      "travel_m_min": 0.25,
+      "arc_energy_J_per_mm_eta1": 142.8,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-018",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "vertical-down fillet and square butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 1.0,
+      "thickness_label": "18 ga",
+      "wire_diameter_mm": 0.8,
+      "wfs_m_min": 3.8,
+      "current_A": 70,
+      "voltage_V": 18,
+      "travel_m_min": 0.38,
+      "arc_energy_J_per_mm_eta1": 198.9,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-019",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "vertical-down fillet and square butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 1.0,
+      "thickness_label": "18 ga",
+      "wire_diameter_mm": 0.9,
+      "wfs_m_min": 3.2,
+      "current_A": 100,
+      "voltage_V": 18,
+      "travel_m_min": 0.48,
+      "arc_energy_J_per_mm_eta1": 225.0,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-020",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "vertical-down fillet and square butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 2.0,
+      "thickness_label": "14 ga",
+      "wire_diameter_mm": 0.8,
+      "wfs_m_min": 5.7,
+      "current_A": 100,
+      "voltage_V": 20,
+      "travel_m_min": 0.5,
+      "arc_energy_J_per_mm_eta1": 240.0,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-021",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "vertical-down fillet and square butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 2.0,
+      "thickness_label": "14 ga",
+      "wire_diameter_mm": 0.9,
+      "wfs_m_min": 4.4,
+      "current_A": 130,
+      "voltage_V": 20,
+      "travel_m_min": 0.5,
+      "arc_energy_J_per_mm_eta1": 312.0,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-022",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "vertical-down fillet and square butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 4.0,
+      "thickness_label": "10 ga",
+      "wire_diameter_mm": 0.8,
+      "wfs_m_min": 7.6,
+      "current_A": 130,
+      "voltage_V": 22,
+      "travel_m_min": 0.5,
+      "arc_energy_J_per_mm_eta1": 343.2,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-023",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "vertical-down fillet and square butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 4.0,
+      "thickness_label": "10 ga",
+      "wire_diameter_mm": 0.9,
+      "wfs_m_min": 6.4,
+      "current_A": 175,
+      "voltage_V": 22,
+      "travel_m_min": 0.5,
+      "arc_energy_J_per_mm_eta1": 462.0,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-024",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "vertical-down fillet and square butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 4.0,
+      "thickness_label": "10 ga",
+      "wire_diameter_mm": 1.1,
+      "wfs_m_min": 3.2,
+      "current_A": 145,
+      "voltage_V": 19,
+      "travel_m_min": 0.5,
+      "arc_energy_J_per_mm_eta1": 330.6,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-025",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "vertical-down fillet and square butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 5.0,
+      "thickness_label": "3/16 in",
+      "wire_diameter_mm": 1.1,
+      "wfs_m_min": 3.8,
+      "current_A": 165,
+      "voltage_V": 20,
+      "travel_m_min": 0.43,
+      "arc_energy_J_per_mm_eta1": 460.5,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-026",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "vertical-down fillet and square butt",
+      "gas": "100% CO2",
+      "gas_iso14175": "C1",
+      "thickness_mm": 6.0,
+      "thickness_label": "1/4 in",
+      "wire_diameter_mm": 1.1,
+      "wfs_m_min": 5.0,
+      "current_A": 200,
+      "voltage_V": 21,
+      "travel_m_min": 0.43,
+      "arc_energy_J_per_mm_eta1": 586.0,
+      "voltage_adjustment": "Decrease 2 V when the gas is an argon/CO2 blend instead of 100% CO2."
+    },
+    {
+      "id": "lincoln-gmaws-027",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "vertical-up fillet",
+      "gas": "75% Ar / 25% CO2",
+      "gas_iso14175": "M21",
+      "thickness_mm": 8.0,
+      "thickness_label": "5/16 in",
+      "wire_diameter_mm": 0.9,
+      "wfs_m_min": 5.7,
+      "current_A": 160,
+      "voltage_V": 18,
+      "travel_m_min": [
+        0.13,
+        0.15
+      ],
+      "arc_energy_J_per_mm_eta1": null,
+      "voltage_adjustment": null,
+      "leg_size_mm": 6.4,
+      "technique": "vee weave or triangle weave"
+    },
+    {
+      "id": "lincoln-gmaws-028",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "vertical-up fillet",
+      "gas": "75% Ar / 25% CO2",
+      "gas_iso14175": "M21",
+      "thickness_mm": 8.0,
+      "thickness_label": "5/16 in",
+      "wire_diameter_mm": 1.1,
+      "wfs_m_min": 3.8,
+      "current_A": 165,
+      "voltage_V": 19,
+      "travel_m_min": [
+        0.1,
+        0.13
+      ],
+      "arc_energy_J_per_mm_eta1": null,
+      "voltage_adjustment": null,
+      "leg_size_mm": 6.4,
+      "technique": "vee weave or triangle weave"
+    },
+    {
+      "id": "lincoln-gmaws-029",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "vertical-up fillet",
+      "gas": "75% Ar / 25% CO2",
+      "gas_iso14175": "M21",
+      "thickness_mm": 10.0,
+      "thickness_label": "3/8 in",
+      "wire_diameter_mm": 0.9,
+      "wfs_m_min": 6.4,
+      "current_A": 175,
+      "voltage_V": 20,
+      "travel_m_min": [
+        0.1,
+        0.11
+      ],
+      "arc_energy_J_per_mm_eta1": null,
+      "voltage_adjustment": null,
+      "leg_size_mm": 7.9,
+      "technique": "vee weave or triangle weave"
+    },
+    {
+      "id": "lincoln-gmaws-030",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "short_circuit",
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas_flow_L_min": [
+        12,
+        17
+      ],
+      "root_gap_mm": [
+        0,
+        1.6
+      ],
+      "filler_family": "carbon steel solid wire, ER70S class in later sections",
+      "joint": "vertical-up fillet",
+      "gas": "75% Ar / 25% CO2",
+      "gas_iso14175": "M21",
+      "thickness_mm": 10.0,
+      "thickness_label": "3/8 in",
+      "wire_diameter_mm": 1.1,
+      "wfs_m_min": 3.8,
+      "current_A": 165,
+      "voltage_V": 19,
+      "travel_m_min": [
+        0.1,
+        0.11
+      ],
+      "arc_energy_J_per_mm_eta1": null,
+      "voltage_adjustment": null,
+      "leg_size_mm": 7.9,
+      "technique": "vee weave or triangle weave"
+    }
+  ]
+}

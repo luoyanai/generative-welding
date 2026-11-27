@@ -1,0 +1,113 @@
+{
+  "id": "tee_full_v5_02",
+  "family": "tee_full_v5",
+  "variant": 2,
+  "label_zh": "完整T形角焊（脉冲MAG）",
+  "source": "v5 complete-joint procedural solids, no trimmed endpoints",
+  "seam_definition": {
+    "kind": "line",
+    "start": [
+      -0.045,
+      -0.044,
+      0.003
+    ],
+    "end": [
+      -0.045,
+      0.044,
+      0.003
+    ],
+    "outward": [
+      -0.7071067811865476,
+      0,
+      0.7071067811865476
+    ]
+  },
+  "seam_length_m": 0.088,
+  "seam_scope": "entire physical selected joint, first boundary to last boundary; no 15 mm endpoint truncation",
+  "components": 2,
+  "component_names": [
+    "base plate",
+    "upright web"
+  ],
+  "part_translation_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "positioner": null,
+  "process_card": {
+    "wire_diameter_mm": 0.9,
+    "wfs_m_min": 5.7,
+    "current_A_approx": 150,
+    "voltage_V": 23,
+    "travel_m_min": 0.5,
+    "simulation_travel_speed_m_s": 0.008333333333333333,
+    "process": "Pulsed MAG / GMAW-P",
+    "transfer_mode": "pulsed",
+    "transfer_frequency_Hz": 150,
+    "shielding_gas": "92% Ar / 8% CO2",
+    "polarity": "DCEP",
+    "sim_tcp_standoff_mm": 3.0,
+    "travel_angle_applied_deg": 10.0,
+    "status": "unqualified simulation preset; no weld quality or certified WPS claim",
+    "source_url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+    "source_printed_page": 67,
+    "base_material": "generic low-carbon steel",
+    "thickness_m": 0.003,
+    "ctwd_status": "CAD nozzle and visible wire; contact tip not physically calibrated",
+    "pulse_peak_current_A": 320,
+    "pulse_base_current_A": 60,
+    "pulse_duty_fraction": 0.34615384615384615,
+    "pulse_scope": "illustrative single-wire pulsed MAG preset; hardware synergic line and WPS require qualification",
+    "ignition_start_s": 2.2,
+    "weld_start_s": 2.35,
+    "weld_end_s": 13.209999999999999,
+    "arc_end_s": 13.51,
+    "weld_duration_s": 10.86,
+    "physical_plate_thickness_m": 0.003,
+    "thermal_effective_thickness_m": 0.0045000000000000005,
+    "thermal_branch_factor": 1.5,
+    "thermal_geometry_model": "unfolded 2D effective 3-branch junction; no 3D CFD"
+  },
+  "schedule": {
+    "ignition_start_s": 2.2,
+    "weld_start_s": 2.35,
+    "weld_end_s": 13.209999999999999,
+    "arc_end_s": 13.51,
+    "retreat_start_s": 14.01,
+    "duration_s": 16.009999999999998,
+    "speed_ramp_s": 0.3,
+    "crater_duration_s": 0.3,
+    "postflow_duration_s": 0.5,
+    "phases": [
+      "approach",
+      "ignition",
+      "welding",
+      "crater",
+      "postflow",
+      "retreat",
+      "complete"
+    ],
+    "preflow_duration_s": 0.2,
+    "burnback_duration_s": 0.05
+  },
+  "closed_components": true,
+  "run_on_off_tabs": "not required for this small demonstration joint; arc initiates at exact edge, stationary crater fill at exact final edge; production tabs/WPS require design qualification",
+  "planning": {
+    "status": "full program IK and sampled CAD collision checks passed",
+    "torch_roll_rad": 0.0,
+    "base_position_m": [
+      -0.5,
+      0.0,
+      0.018
+    ],
+    "knots": 271,
+    "continuous_collision_proof": false,
+    "tool": "resolved CAD nozzle + 15 mm visible wire; flange adapter +4 mm",
+    "arc_gap_mm": 3.0
+  },
+  "dresspack_connector": {
+    "kind": "original CAD rear grip port",
+    "frame": "torch_body"
+  }
+}

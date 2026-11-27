@@ -1,0 +1,116 @@
+{
+  "id": "curved_rib_full_v5",
+  "family": "curved_rib_full_v5",
+  "variant": 0,
+  "label_zh": "完整曲线加强筋角焊",
+  "source": "v5 complete-joint procedural solids, no trimmed endpoints",
+  "seam_definition": {
+    "kind": "arc",
+    "radius_m": 0.06,
+    "z_m": 0.003,
+    "start_angle_rad": 2.356194490192345,
+    "sweep_angle_rad": 1.5707963267948966,
+    "closed": false
+  },
+  "seam_length_m": 0.09424777960769379,
+  "seam_scope": "entire physical selected joint, first boundary to last boundary; no 15 mm endpoint truncation",
+  "components": 2,
+  "component_names": [
+    "base plate",
+    "rolled curved rib"
+  ],
+  "part_translation_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "positioner": null,
+  "process_card": {
+    "wire_diameter_mm": 0.9,
+    "wfs_m_min": 5.7,
+    "current_A_approx": 160,
+    "voltage_V": 21,
+    "travel_m_min": 0.5,
+    "simulation_travel_speed_m_s": 0.008333333333333333,
+    "process": "MAG / GMAW short-circuit",
+    "transfer_mode": "short_circuit",
+    "transfer_frequency_Hz": 110,
+    "shielding_gas": "100% CO2",
+    "polarity": "DCEP",
+    "sim_tcp_standoff_mm": 3.0,
+    "travel_angle_applied_deg": 10.0,
+    "status": "unqualified simulation preset; no weld quality or certified WPS claim",
+    "source_url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+    "source_printed_page": 67,
+    "base_material": "generic low-carbon steel",
+    "thickness_m": 0.003,
+    "ctwd_status": "CAD nozzle and visible wire; contact tip not physically calibrated",
+    "ignition_start_s": 2.2,
+    "weld_start_s": 2.35,
+    "weld_end_s": 13.959733552923256,
+    "arc_end_s": 14.259733552923256,
+    "weld_duration_s": 11.609733552923256,
+    "physical_plate_thickness_m": 0.003,
+    "thermal_effective_thickness_m": 0.0045000000000000005,
+    "thermal_branch_factor": 1.5,
+    "thermal_geometry_model": "unfolded 2D effective 3-branch junction; no 3D CFD"
+  },
+  "schedule": {
+    "ignition_start_s": 2.2,
+    "weld_start_s": 2.35,
+    "weld_end_s": 13.959733552923256,
+    "arc_end_s": 14.259733552923256,
+    "retreat_start_s": 14.759733552923256,
+    "duration_s": 16.759733552923258,
+    "speed_ramp_s": 0.3,
+    "crater_duration_s": 0.3,
+    "postflow_duration_s": 0.5,
+    "phases": [
+      "approach",
+      "ignition",
+      "welding",
+      "crater",
+      "postflow",
+      "retreat",
+      "complete"
+    ],
+    "preflow_duration_s": 0.2,
+    "burnback_duration_s": 0.05
+  },
+  "closed_components": true,
+  "run_on_off_tabs": "not required for this small demonstration joint; arc initiates at exact edge, stationary crater fill at exact final edge; production tabs/WPS require design qualification",
+  "planning": {
+    "status": "full program IK and sampled CAD collision checks passed",
+    "torch_roll_rad": -1.5707963267948966,
+    "base_position_m": [
+      -0.62,
+      0.0,
+      0.018
+    ],
+    "knots": 284,
+    "continuous_collision_proof": false,
+    "tool": "resolved CAD nozzle + 15 mm visible wire; flange adapter +4 mm",
+    "arc_gap_mm": 3.0
+  },
+  "dresspack_connector": {
+    "kind": "robotic adapter side service connector",
+    "frame": "wrist_3_link",
+    "axis_local": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "start_local_m": [
+      0.035,
+      0.0,
+      0.024
+    ],
+    "end_local_m": [
+      0.065,
+      0.0,
+      0.024
+    ],
+    "radius_m": 0.011,
+    "assembly": "fixed elbow/coupler supplies torch internally from the robotic adapter; must be modeled explicitly"
+  }
+}

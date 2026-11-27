@@ -1,0 +1,146 @@
+{
+  "source": [
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 7,
+      "note": "mode descriptions"
+    },
+    {
+      "publisher": "Fronius",
+      "document": "Training documentation MIG/MAG welding",
+      "url": "https://www.fronius.com/~/downloads/Perfect%20Welding/Training%20Documents/PW_TD_MIG_MAG_EN.pdf",
+      "retrieved": "2026-11-04",
+      "use": "training document; not a qualified WPS",
+      "printed_page": 10,
+      "note": "ISO 4063 numbers"
+    },
+    {
+      "publisher": "TWI",
+      "document": "Job Knowledge: MIG welding",
+      "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/mig-welding-004",
+      "retrieved": "2026-11-04",
+      "use": "public technical summary; not a qualified WPS",
+      "printed_page": null,
+      "note": "1.2 mm voltage anchors"
+    }
+  ],
+  "iso_4063": [
+    {
+      "number": 131,
+      "name": "MIG, solid wire",
+      "gas": "inert"
+    },
+    {
+      "number": 132,
+      "name": "MIG, flux-cored wire",
+      "gas": "inert"
+    },
+    {
+      "number": 133,
+      "name": "MIG, metal-cored wire",
+      "gas": "inert"
+    },
+    {
+      "number": 135,
+      "name": "MAG, solid wire",
+      "gas": "active"
+    },
+    {
+      "number": 136,
+      "name": "MAG, flux-cored wire",
+      "gas": "active"
+    },
+    {
+      "number": 138,
+      "name": "MAG, metal-cored wire",
+      "gas": "active"
+    }
+  ],
+  "modes": [
+    {
+      "id": "short_circuit",
+      "names": [
+        "GMAW-S",
+        "dip transfer",
+        "短路过渡"
+      ],
+      "arc": "wire shorts into the pool",
+      "where": "thin sheet, root, out of position",
+      "lincoln_frequency_Hz": [
+        20,
+        200
+      ],
+      "electrode_extension_mm": [
+        10,
+        12
+      ]
+    },
+    {
+      "id": "controlled_short_circuit",
+      "names": [
+        "STT",
+        "LSC",
+        "CMT"
+      ],
+      "arc": "short circuit is broken at low current, or the wire is reversed",
+      "cmt_frequency_Hz": [
+        50,
+        160
+      ]
+    },
+    {
+      "id": "globular",
+      "names": [
+        "globular",
+        "intermediate arc"
+      ],
+      "arc": "large drops, irregular short circuits",
+      "where": "Fronius says the intermediate arc should be avoided"
+    },
+    {
+      "id": "axial_spray",
+      "names": [
+        "spray",
+        "喷射过渡"
+      ],
+      "arc": "fine axial droplets, no short circuit",
+      "where": "flat and horizontal, thicker plate",
+      "electrode_extension_mm": [
+        19,
+        25
+      ],
+      "co2_limit": "CO2 alone does not support an open spray or pulsed arc"
+    },
+    {
+      "id": "pulsed_spray",
+      "names": [
+        "GMAW-P",
+        "脉冲MAG"
+      ],
+      "arc": "one droplet per pulse above the spray transition, then a low background",
+      "gas_limit": "argon with at most about 18% CO2 for carbon steel"
+    }
+  ],
+  "twi_12mm_wire_anchors": {
+    "wire_diameter_mm": 1.2,
+    "short_circuit_voltage_V": {
+      "at_100A": 17,
+      "at_200A": 22
+    },
+    "spray_voltage_V": {
+      "at_250A": 27,
+      "at_400A": 35
+    },
+    "typical_wire_diameter_mm": [
+      0.6,
+      1.6
+    ],
+    "polarity": "DCEP",
+    "power_source": "constant voltage; current follows wire feed speed"
+  }
+}

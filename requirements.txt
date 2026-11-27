@@ -1,0 +1,5 @@
+# Standalone workpiece generation and geometry processing.
+numpy==1.26.4
+scipy==1.14.1
+trimesh==5.1.1
+Pillow>=10,<12

@@ -1,0 +1,234 @@
+{
+  "id": "pipe_small_v5",
+  "family": "pipe_circle_v5",
+  "variant": 0,
+  "label_zh": "完整360度小管环焊（实体单轴变位机）",
+  "source": "v6 complete short jobs; originals preserved",
+  "seam_definition": {
+    "kind": "circle",
+    "radius_m": 0.02,
+    "z_m": 0.003,
+    "start_angle_rad": 3.141592653589793,
+    "sweep_angle_rad": 6.283185307179586,
+    "closed": true
+  },
+  "seam_length_m": 0.12566370614359174,
+  "seam_scope": "full physical selected joint boundary-to-boundary; closed ring exact360degrees; no missing endpoint segments",
+  "components": 2,
+  "component_names": [
+    "flange",
+    "small tube"
+  ],
+  "part_translation_m": [
+    0.0,
+    0.0,
+    0.12
+  ],
+  "positioner": {
+    "axis": [
+      0,
+      0,
+      1
+    ],
+    "translation_m": [
+      0.0,
+      0.0,
+      0.12
+    ],
+    "angle_start_rad": 0.0,
+    "angle_end_rad": -6.283185307179586,
+    "rotating_part": "entire flange and tube",
+    "support_radius_m": 0.105,
+    "support_top_z_m": 0.12,
+    "motion": "continuous unwrapped full turn; cosine acceleration/deceleration; no hidden rotation or pose reset"
+  },
+  "process_card": {
+    "wire_diameter_mm": 0.9,
+    "wfs_m_min": 4.5,
+    "current_A_approx": 136.76054617127883,
+    "voltage_V": 26.0,
+    "travel_m_min": 0.5,
+    "simulation_travel_speed_m_s": 0.008333333333333333,
+    "process": "Pulsed MAG / GMAW-P",
+    "transfer_mode": "pulsed",
+    "transfer_frequency_Hz": 150.0,
+    "shielding_gas": "92% Ar / 8% CO2",
+    "polarity": "DCEP",
+    "sim_tcp_standoff_mm": 3.0,
+    "travel_angle_applied_deg": 10.0,
+    "status": "unqualified simulation preset; no weld quality or certified WPS claim",
+    "source_url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+    "source_printed_page": 67,
+    "base_material": "generic low-carbon steel",
+    "thickness_m": 0.003,
+    "ctwd_status": "CAD nozzle and visible wire; contact tip not physically calibrated",
+    "ignition_start_s": 2.2,
+    "weld_start_s": 2.35,
+    "weld_end_s": 17.72964473723101,
+    "arc_end_s": 18.02964473723101,
+    "weld_duration_s": 15.37964473723101,
+    "physical_plate_thickness_m": 0.003,
+    "thermal_effective_thickness_m": 0.0045000000000000005,
+    "thermal_branch_factor": 1.5,
+    "thermal_geometry_model": "V7 actual3D mother CAD, physical3mm; legacy2D fallback thickness retained separately; no liquid-flow CFD",
+    "reference_current_A": 175.0,
+    "reference_wfs_m_min": 6.4,
+    "source_pdf_page_index": 66,
+    "source_reference_plate_thickness_m": 0.004,
+    "source_row_context": "carbon/low-alloy steel, CO2 short-circuit horizontal fillets/flat butt joints; 4 mm plate, 0.9 mm wire, 6.4 m/min, 175 A, 22 V",
+    "process_selection_note": "Selected using conservative actual-CAD3D enthalpy, complete-seam simultaneous parent melting and mass-conserving toe-chord surface checks; no experimental calibration or weld-quality qualification",
+    "pulse_peak_current_A": 320.0,
+    "pulse_base_current_A": 60.0,
+    "pulse_duty_fraction": 0.3461538,
+    "metal_retention": 0.998,
+    "gaussian_heat_source_sigma_m": [
+      0.003,
+      0.0032,
+      0.0012
+    ],
+    "gaussian_heat_source_depth_center_m": 0.001,
+    "pulse_scope": "prescribed waveform shape normalized to the WFS-coupled mean current; manufacturer short-circuit reference row does not qualify these pulsed settings",
+    "hot_start_scope": "Current-amplitude boost for0.45s from ignition, smooth to cruise; unchanged voltage waveform; same multiplier in thermalVI and displayed current; WFS/path/time unchanged",
+    "hot_start_nominal_mean_current_A": 136.7605461712788,
+    "hot_start_maximum_mean_current_A": 184.6267373312264,
+    "process_scope": "Prescribed numerical operating point 136.76055A/26V at WFS4.5m/min; not a qualified WPS",
+    "termination_scope": "last0.3s travel deceleration uses WFS floor0.02 and power floor0.45; continuous crater to0, final50ms burnback",
+    "heat_source_scope": "Prescribed finite Gaussian footprint and signed centre; not fitted to measured coupons or a plasma solution",
+    "resolved_period_current_minimum_A": 54.70422180323604,
+    "resolved_period_current_peak_A": 291.7558496172589,
+    "resolved_mean_VI_W": 4191.95107089916,
+    "pulse_parameter_convention": "pulse_peak/base_current_A define the carrier shape before mean-current normalization; resolved_period fields are actual normalized waveform values",
+    "hot_start_maximum_instantaneous_current_A": 393.87039698329954
+  },
+  "schedule": {
+    "ignition_start_s": 2.2,
+    "weld_start_s": 2.35,
+    "weld_end_s": 17.72964473723101,
+    "arc_end_s": 18.02964473723101,
+    "retreat_start_s": 18.52964473723101,
+    "duration_s": 20.52964473723101,
+    "speed_ramp_s": 0.3,
+    "crater_duration_s": 0.3,
+    "postflow_duration_s": 0.5,
+    "phases": [
+      "approach",
+      "ignition",
+      "welding",
+      "crater",
+      "postflow",
+      "retreat",
+      "complete"
+    ],
+    "preflow_duration_s": 0.2,
+    "burnback_duration_s": 0.05
+  },
+  "closed_components": true,
+  "run_on_off_tabs": "not required for this small demonstration joint; arc initiates at exact edge, stationary crater fill at exact final edge; production tabs/WPS require design qualification",
+  "cell_transform": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "weave": null,
+  "job_mode": "full_circle",
+  "robot_base_transform_cell": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      -0.5
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.018
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "planning": {
+    "status": "complete IK and full CAD / cable-knot checks passed",
+    "torch_roll_rad": -1.5707963267948966,
+    "base_position_local_m": [
+      -0.5,
+      0.0,
+      0.018
+    ],
+    "robot_base_transform_cell": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -0.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.018
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "knots": 824,
+    "continuous_collision_proof": false,
+    "program_transform_applies_to": "every robot/torch CAD link, part, weld contact and dresspack; not just camera or marker"
+  },
+  "process_control_v7": {
+    "version": 1,
+    "end_feed_floor": 0.02,
+    "end_power_floor": 0.45,
+    "end_power_speed_exponent": 0.65,
+    "acceleration_feed_follow": false,
+    "acceleration_feed_floor": 0.1,
+    "ignition_feed_start": 0.25,
+    "ignition_feed_end": 0.1,
+    "ignition_power_start": 1.0,
+    "scope": "prescribed programmable process envelope; not a qualified hardware synergic line or WPS",
+    "hot_start_power_fraction": 1.35,
+    "hot_start_duration_s": 0.45,
+    "maximum_power_fraction": 1.35
+  }
+}

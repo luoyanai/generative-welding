@@ -1,0 +1,207 @@
+{
+  "source": {
+    "publisher": "The Lincoln Electric Company",
+    "document": "Gas Metal Arc Welding Guide",
+    "document_id": "C4200",
+    "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+    "retrieved": "2026-11-04",
+    "use": "manufacturer starting guideline; not a qualified WPS",
+    "printed_page": 67
+  },
+  "candidates": [
+    {
+      "id": "cs_3mm_0p9_flat_co2",
+      "reason": "Exact published point behind the current butt, pipe and curved short-circuit cards: 0.9 mm, 5.7 m/min, 160 A, 21 V, 0.50 m/min.",
+      "source_row": "lincoln-gmaws-010",
+      "process_card": {
+        "wire_diameter_mm": 0.9,
+        "wfs_m_min": 5.7,
+        "current_A_approx": 160,
+        "voltage_V": 21,
+        "travel_m_min": 0.5,
+        "process": "MAG / GMAW short-circuit",
+        "transfer_mode": "short_circuit",
+        "shielding_gas": "100% CO2",
+        "polarity": "DCEP",
+        "ctwd_mm": 13,
+        "thickness_mm": 3.0,
+        "gas_flow_L_min": [
+          12,
+          17
+        ],
+        "root_gap_mm": [
+          0,
+          1.6
+        ],
+        "status": "manufacturer starting point transcribed from Lincoln GMAW Guide p.67; not a qualified WPS"
+      },
+      "arc_energy_J_per_mm_eta1": 403.2
+    },
+    {
+      "id": "cs_3mm_0p9_flat_argon_blend",
+      "reason": "Same row with the guide's own adjustment: subtract 2 V for an argon/CO2 blend. Voltage stored as 19.",
+      "source_row": "lincoln-gmaws-010",
+      "process_card": {
+        "wire_diameter_mm": 0.9,
+        "wfs_m_min": 5.7,
+        "current_A_approx": 160,
+        "voltage_V": 19,
+        "travel_m_min": 0.5,
+        "process": "MAG / GMAW short-circuit",
+        "transfer_mode": "short_circuit",
+        "shielding_gas": "argon/CO2 blend",
+        "polarity": "DCEP",
+        "ctwd_mm": 13,
+        "thickness_mm": 3.0,
+        "gas_flow_L_min": [
+          12,
+          17
+        ],
+        "root_gap_mm": [
+          0,
+          1.6
+        ],
+        "status": "manufacturer starting point transcribed from Lincoln GMAW Guide p.67; not a qualified WPS",
+        "voltage_basis": "published 21 V on 100% CO2 minus 2 V"
+      },
+      "arc_energy_J_per_mm_eta1": 364.8
+    },
+    {
+      "id": "cs_2mm_0p9_flat_co2",
+      "reason": "14 ga / 2 mm, 0.9 mm wire.",
+      "source_row": "lincoln-gmaws-008",
+      "process_card": {
+        "wire_diameter_mm": 0.9,
+        "wfs_m_min": 4.4,
+        "current_A_approx": 130,
+        "voltage_V": 20,
+        "travel_m_min": 0.45,
+        "process": "MAG / GMAW short-circuit",
+        "transfer_mode": "short_circuit",
+        "shielding_gas": "100% CO2",
+        "polarity": "DCEP",
+        "ctwd_mm": 13,
+        "thickness_mm": 2.0,
+        "gas_flow_L_min": [
+          12,
+          17
+        ],
+        "root_gap_mm": [
+          0,
+          1.6
+        ],
+        "status": "manufacturer starting point transcribed from Lincoln GMAW Guide p.67; not a qualified WPS"
+      },
+      "arc_energy_J_per_mm_eta1": 346.7
+    },
+    {
+      "id": "cs_1p5mm_0p9_flat_co2",
+      "reason": "16 ga / 1.5 mm, 0.9 mm wire.",
+      "source_row": "lincoln-gmaws-006",
+      "process_card": {
+        "wire_diameter_mm": 0.9,
+        "wfs_m_min": 3.8,
+        "current_A_approx": 120,
+        "voltage_V": 19,
+        "travel_m_min": 0.5,
+        "process": "MAG / GMAW short-circuit",
+        "transfer_mode": "short_circuit",
+        "shielding_gas": "100% CO2",
+        "polarity": "DCEP",
+        "ctwd_mm": 13,
+        "thickness_mm": 1.5,
+        "gas_flow_L_min": [
+          12,
+          17
+        ],
+        "root_gap_mm": [
+          0,
+          1.6
+        ],
+        "status": "manufacturer starting point transcribed from Lincoln GMAW Guide p.67; not a qualified WPS"
+      },
+      "arc_energy_J_per_mm_eta1": 273.6
+    },
+    {
+      "id": "cs_4mm_0p9_flat_co2",
+      "reason": "10 ga / 4 mm, 0.9 mm wire.",
+      "source_row": "lincoln-gmaws-012",
+      "process_card": {
+        "wire_diameter_mm": 0.9,
+        "wfs_m_min": 6.4,
+        "current_A_approx": 175,
+        "voltage_V": 22,
+        "travel_m_min": 0.5,
+        "process": "MAG / GMAW short-circuit",
+        "transfer_mode": "short_circuit",
+        "shielding_gas": "100% CO2",
+        "polarity": "DCEP",
+        "ctwd_mm": 13,
+        "thickness_mm": 4.0,
+        "gas_flow_L_min": [
+          12,
+          17
+        ],
+        "root_gap_mm": [
+          0,
+          1.6
+        ],
+        "status": "manufacturer starting point transcribed from Lincoln GMAW Guide p.67; not a qualified WPS"
+      },
+      "arc_energy_J_per_mm_eta1": 462.0
+    },
+    {
+      "id": "cs_0p9mm_0p9_flat_co2",
+      "reason": "20 ga / 0.9 mm sheet, 0.9 mm wire.",
+      "source_row": "lincoln-gmaws-004",
+      "process_card": {
+        "wire_diameter_mm": 0.9,
+        "wfs_m_min": 2.5,
+        "current_A_approx": 80,
+        "voltage_V": 18,
+        "travel_m_min": 0.33,
+        "process": "MAG / GMAW short-circuit",
+        "transfer_mode": "short_circuit",
+        "shielding_gas": "100% CO2",
+        "polarity": "DCEP",
+        "ctwd_mm": 13,
+        "thickness_mm": 0.9,
+        "gas_flow_L_min": [
+          12,
+          17
+        ],
+        "root_gap_mm": [
+          0,
+          1.6
+        ],
+        "status": "manufacturer starting point transcribed from Lincoln GMAW Guide p.67; not a qualified WPS"
+      },
+      "arc_energy_J_per_mm_eta1": 261.8
+    },
+    {
+      "id": "cs_2p4mm_0p9_stt_co2",
+      "reason": "Closest published controlled-short-circuit waveform for 0.9 mm wire and 100% CO2 near the training-field sheet thickness. Average current is 120 A, not the 160 A conventional short-circuit point.",
+      "source_row": "lincoln-stt-cs-035-co2-03",
+      "process_card": {
+        "wire_diameter_mm": 0.9,
+        "wfs_m_min": 4.8,
+        "current_A_approx": 120,
+        "voltage_V": null,
+        "travel_m_min": 0.3,
+        "process": "STT II / controlled short circuit",
+        "transfer_mode": "controlled_short_circuit",
+        "shielding_gas": "100% CO2",
+        "polarity": "DCEP",
+        "ctwd_mm": 9,
+        "thickness_mm": 2.4,
+        "peak_current_A": 290,
+        "background_current_A": 70,
+        "tailout": [
+          0,
+          3
+        ],
+        "status": "STT II starting point. Voltage is not published for this row. Not a qualified WPS."
+      }
+    }
+  ]
+}

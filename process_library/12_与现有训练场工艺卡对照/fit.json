@@ -1,0 +1,76 @@
+{
+  "training_field_cards": [
+    {
+      "used_by": [
+        "butt_short_v5",
+        "butt_full_v5",
+        "pipe_small_v5",
+        "pipe_circle_v5",
+        "curved_short_v5",
+        "curved_rib_full_v5 and their _01/_02/_03 copies"
+      ],
+      "card": {
+        "wire_diameter_mm": 0.9,
+        "wfs_m_min": 5.7,
+        "current_A_approx": 160,
+        "voltage_V": 21,
+        "travel_m_min": 0.5,
+        "gas": "100% CO2",
+        "mode": "short_circuit",
+        "thickness_mm": 3
+      },
+      "library_match": "lincoln-gmaws-010",
+      "match": "exact on wire, WFS, current, voltage, travel and gas",
+      "not_in_that_row": [
+        "CTWD is 13 mm in the guide; the scene TCP standoff is 3 mm and is not a calibrated contact-tip distance",
+        "gas flow 12-17 L/min is not on the process card",
+        "deposition efficiency for 100% CO2 short circuit is 0.90-0.93, while the thermal model uses metal_retention 0.992"
+      ]
+    },
+    {
+      "used_by": [
+        "tee_weave_v5",
+        "tee_full_v5 and _01/_02/_03 copies"
+      ],
+      "card": {
+        "wire_diameter_mm": 0.9,
+        "wfs_m_min": 5.7,
+        "current_A_approx": 150,
+        "voltage_V": 23,
+        "travel_m_min": 0.5,
+        "gas": "92% Ar / 8% CO2",
+        "mode": "pulsed",
+        "pulse_peak_A": 320,
+        "pulse_base_A": 60,
+        "frequency_Hz": 150
+      },
+      "library_match": null,
+      "match": "no published pulsed row in these guides uses 0.9 mm wire at 5.7 m/min",
+      "nearest_constraints": [
+        "Axial-spray transition for 0.9 mm solid wire in 90% Ar / 10% CO2 is 175-185 A. A 150 A average is below that threshold, so a pulsed open arc is the relevant mode family.",
+        "Lincoln pulsed fillet table on page 69 is 1.1 mm wire, 7.6-9.5 m/min, and does not publish peak, background or frequency.",
+        "92% Ar / 8% CO2 sits in ISO 14175 M20 (more than 5 and at most 15% CO2). Pulsed carbon-steel gas in the Lincoln guide is limited to about 18% CO2."
+      ]
+    },
+    {
+      "used_by": [
+        "overhead_v5"
+      ],
+      "card": {
+        "wire_diameter_mm": 0.9,
+        "wfs_m_min": 5.0,
+        "current_A_approx": 135,
+        "voltage_V": 22,
+        "travel_m_min": 0.36,
+        "gas": "92% Ar / 8% CO2",
+        "mode": "pulsed"
+      },
+      "library_match": null,
+      "match": "no published 0.9 mm pulsed point at 5.0 m/min and 135 A",
+      "nearest_constraints": [
+        "Same spray-transition limit: 175-185 A for 0.9 mm in 90/10.",
+        "A conventional short-circuit neighbour is lincoln-gmaws-008: 0.9 mm, 4.4 m/min, 130 A, 20 V, 0.45 m/min on 100% CO2 at 2 mm."
+      ]
+    }
+  ]
+}

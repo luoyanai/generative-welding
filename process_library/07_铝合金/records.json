@@ -1,0 +1,473 @@
+{
+  "source": [
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 60,
+      "note": "gas"
+    },
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 77,
+      "note": "fillet and lap"
+    }
+  ],
+  "gas": {
+    "up_to_12mm": "100% argon",
+    "thicker": "75% Ar / 25% He or 75% He / 25% Ar",
+    "never": "oxygen, hydrogen or CO2, even in trace amounts",
+    "flow_L_min": [
+      14,
+      47
+    ]
+  },
+  "fillet_and_lap": [
+    {
+      "id": "lincoln-al-fillet-01",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "F, V, H, O",
+      "passes_one_side": 1,
+      "thickness_mm": 2,
+      "wire_diameter_mm": 0.8,
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 14,
+      "current_A": [
+        100,
+        130
+      ],
+      "voltage_V": [
+        18,
+        22
+      ],
+      "travel_m_min": [
+        0.6,
+        0.76
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    },
+    {
+      "id": "lincoln-al-fillet-02",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "F",
+      "passes_one_side": 1,
+      "thickness_mm": 3,
+      "wire_diameter_mm": [
+        0.8,
+        1.2
+      ],
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 14,
+      "current_A": [
+        125,
+        150
+      ],
+      "voltage_V": [
+        20,
+        24
+      ],
+      "travel_m_min": [
+        0.6,
+        0.76
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    },
+    {
+      "id": "lincoln-al-fillet-03",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "V, H",
+      "passes_one_side": 1,
+      "thickness_mm": 3,
+      "wire_diameter_mm": 0.8,
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 14,
+      "current_A": [
+        110,
+        130
+      ],
+      "voltage_V": [
+        19,
+        23
+      ],
+      "travel_m_min": [
+        0.6,
+        0.76
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    },
+    {
+      "id": "lincoln-al-fillet-04",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "O",
+      "passes_one_side": 1,
+      "thickness_mm": 3,
+      "wire_diameter_mm": [
+        0.8,
+        1.2
+      ],
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 19,
+      "current_A": [
+        115,
+        140
+      ],
+      "voltage_V": [
+        20,
+        24
+      ],
+      "travel_m_min": [
+        0.6,
+        0.76
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    },
+    {
+      "id": "lincoln-al-fillet-05",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "F",
+      "passes_one_side": 1,
+      "thickness_mm": 5,
+      "wire_diameter_mm": 1.2,
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 14,
+      "current_A": [
+        180,
+        210
+      ],
+      "voltage_V": [
+        22,
+        26
+      ],
+      "travel_m_min": [
+        0.6,
+        0.76
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    },
+    {
+      "id": "lincoln-al-fillet-06",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "V, H",
+      "passes_one_side": 1,
+      "thickness_mm": 5,
+      "wire_diameter_mm": [
+        0.8,
+        1.2
+      ],
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 16,
+      "current_A": [
+        130,
+        175
+      ],
+      "voltage_V": [
+        21,
+        25
+      ],
+      "travel_m_min": [
+        0.6,
+        0.76
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    },
+    {
+      "id": "lincoln-al-fillet-07",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "O",
+      "passes_one_side": 1,
+      "thickness_mm": 5,
+      "wire_diameter_mm": [
+        0.8,
+        1.2
+      ],
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 21,
+      "current_A": [
+        130,
+        190
+      ],
+      "voltage_V": [
+        22,
+        26
+      ],
+      "travel_m_min": [
+        0.6,
+        0.76
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    },
+    {
+      "id": "lincoln-al-fillet-08",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "F",
+      "passes_one_side": 1,
+      "thickness_mm": 6,
+      "wire_diameter_mm": [
+        1.2,
+        1.6
+      ],
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 19,
+      "current_A": [
+        170,
+        240
+      ],
+      "voltage_V": [
+        24,
+        28
+      ],
+      "travel_m_min": [
+        0.6,
+        0.76
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    },
+    {
+      "id": "lincoln-al-fillet-09",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "V, H",
+      "passes_one_side": 1,
+      "thickness_mm": 6,
+      "wire_diameter_mm": 1.2,
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 21,
+      "current_A": [
+        170,
+        210
+      ],
+      "voltage_V": [
+        23,
+        27
+      ],
+      "travel_m_min": [
+        0.6,
+        0.76
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    },
+    {
+      "id": "lincoln-al-fillet-10",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "O",
+      "passes_one_side": 1,
+      "thickness_mm": 6,
+      "wire_diameter_mm": [
+        1.2,
+        1.6
+      ],
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 28,
+      "current_A": [
+        190,
+        220
+      ],
+      "voltage_V": [
+        24,
+        28
+      ],
+      "travel_m_min": [
+        0.6,
+        0.76
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    },
+    {
+      "id": "lincoln-al-fillet-11",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "F",
+      "passes_one_side": 1,
+      "thickness_mm": 10,
+      "wire_diameter_mm": 1.6,
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 24,
+      "current_A": [
+        240,
+        300
+      ],
+      "voltage_V": [
+        26,
+        29
+      ],
+      "travel_m_min": [
+        0.46,
+        0.64
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    },
+    {
+      "id": "lincoln-al-fillet-12",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "H, V",
+      "passes_one_side": 3,
+      "thickness_mm": 10,
+      "wire_diameter_mm": 1.6,
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 28,
+      "current_A": [
+        190,
+        240
+      ],
+      "voltage_V": [
+        24,
+        27
+      ],
+      "travel_m_min": [
+        0.6,
+        0.76
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    },
+    {
+      "id": "lincoln-al-fillet-13",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "O",
+      "passes_one_side": 3,
+      "thickness_mm": 10,
+      "wire_diameter_mm": 1.6,
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 40,
+      "current_A": [
+        200,
+        240
+      ],
+      "voltage_V": [
+        25,
+        28
+      ],
+      "travel_m_min": [
+        0.6,
+        0.76
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    },
+    {
+      "id": "lincoln-al-fillet-14",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "F",
+      "passes_one_side": 4,
+      "thickness_mm": 19,
+      "wire_diameter_mm": 2.4,
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 28,
+      "current_A": [
+        360,
+        380
+      ],
+      "voltage_V": [
+        26,
+        30
+      ],
+      "travel_m_min": [
+        0.46,
+        0.64
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    },
+    {
+      "id": "lincoln-al-fillet-15",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "H, V",
+      "passes_one_side": [
+        4,
+        6
+      ],
+      "thickness_mm": 19,
+      "wire_diameter_mm": 1.6,
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 33,
+      "current_A": [
+        260,
+        310
+      ],
+      "voltage_V": [
+        25,
+        29
+      ],
+      "travel_m_min": [
+        0.6,
+        0.76
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    },
+    {
+      "id": "lincoln-al-fillet-16",
+      "material": "aluminum",
+      "mode": "GMAW, spray or pulse as required by the current",
+      "joint": "fillet and lap",
+      "position": "O",
+      "passes_one_side": 10,
+      "thickness_mm": 19,
+      "wire_diameter_mm": 1.6,
+      "polarity": "DCEP",
+      "gas": "argon",
+      "gas_flow_L_min": 40,
+      "current_A": [
+        275,
+        310
+      ],
+      "voltage_V": [
+        25,
+        29
+      ],
+      "travel_m_min": [
+        0.6,
+        0.76
+      ],
+      "filler_note": "5xxx electrodes: high side of the current range and low side of the voltage range. 1xxx, 2xxx and 4xxx: lower current and higher voltage."
+    }
+  ],
+  "omitted": "The groove table on printed page 76 is not transcribed. Its joint-preparation columns do not survive text extraction cleanly enough to keep every current with the right preparation."
+}

@@ -1,0 +1,212 @@
+{
+  "id": "butt_short_v5",
+  "family": "butt_full_v5",
+  "variant": 0,
+  "label_zh": "平缓余高完整对接（低送丝脉冲MAG）",
+  "source": "v6 complete short jobs; originals preserved",
+  "seam_definition": {
+    "kind": "line",
+    "start": [
+      0,
+      -0.02,
+      0.003
+    ],
+    "end": [
+      0,
+      0.02,
+      0.003
+    ],
+    "outward": [
+      0,
+      0,
+      1
+    ]
+  },
+  "seam_length_m": 0.04,
+  "seam_scope": "full physical selected joint boundary-to-boundary; closed ring exact360degrees; no missing endpoint segments",
+  "components": 2,
+  "component_names": [
+    "left square plate",
+    "right square plate"
+  ],
+  "part_translation_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "positioner": null,
+  "process_card": {
+    "wire_diameter_mm": 0.9,
+    "wfs_m_min": 3.8,
+    "current_A_approx": 120.46367311539791,
+    "voltage_V": 24.0,
+    "travel_m_min": 0.5,
+    "simulation_travel_speed_m_s": 0.008333333333333333,
+    "process": "Pulsed MAG / GMAW-P",
+    "transfer_mode": "pulsed",
+    "transfer_frequency_Hz": 110.0,
+    "shielding_gas": "92% Ar / 8% CO2",
+    "polarity": "DCEP",
+    "sim_tcp_standoff_mm": 3.0,
+    "travel_angle_applied_deg": 10.0,
+    "status": "unqualified simulation preset; no weld quality or certified WPS claim",
+    "source_url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+    "source_printed_page": 67,
+    "base_material": "generic low-carbon steel",
+    "thickness_m": 0.003,
+    "ctwd_status": "CAD nozzle and visible wire; contact tip not physically calibrated",
+    "ignition_start_s": 2.2,
+    "weld_start_s": 2.35,
+    "weld_end_s": 7.449999999999999,
+    "arc_end_s": 7.75,
+    "weld_duration_s": 5.1,
+    "physical_plate_thickness_m": 0.003,
+    "thermal_effective_thickness_m": 0.003,
+    "thermal_branch_factor": 1.0,
+    "thermal_geometry_model": "V7 actual3D mother CAD, physical3mm; legacy2D fallback thickness3mm; no liquid-flow CFD",
+    "reference_wfs_m_min": 5.7,
+    "reference_current_A": 160.0,
+    "pulse_peak_current_A": 320.0,
+    "pulse_base_current_A": 60.0,
+    "pulse_duty_fraction": 0.3461538,
+    "metal_retention": 0.98,
+    "gaussian_heat_source_sigma_m": [
+      0.003,
+      0.0032,
+      0.001
+    ],
+    "heat_source_scope": "Prescribed broad shallow Gaussian footprint; not fitted to a measured arc profile or qualified WPS",
+    "process_selection_note": "Selected butt_pulse_3p2 numerical candidate; actual current is WFS-coupled from160Aat5.7m/min, not an independent160A command",
+    "pulse_scope": "prescribed single-pulse simulation waveform; source reference does not qualify these pulsed settings"
+  },
+  "schedule": {
+    "ignition_start_s": 2.2,
+    "weld_start_s": 2.35,
+    "weld_end_s": 7.449999999999999,
+    "arc_end_s": 7.75,
+    "retreat_start_s": 8.25,
+    "duration_s": 10.25,
+    "speed_ramp_s": 0.3,
+    "crater_duration_s": 0.3,
+    "postflow_duration_s": 0.5,
+    "phases": [
+      "approach",
+      "ignition",
+      "welding",
+      "crater",
+      "postflow",
+      "retreat",
+      "complete"
+    ],
+    "preflow_duration_s": 0.2,
+    "burnback_duration_s": 0.05
+  },
+  "closed_components": true,
+  "run_on_off_tabs": "not required for this small demonstration joint; arc initiates at exact edge, stationary crater fill at exact final edge; production tabs/WPS require design qualification",
+  "cell_transform": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "weave": null,
+  "job_mode": "short_straight",
+  "robot_base_transform_cell": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      -0.5
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.018
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "planning": {
+    "status": "complete IK and full CAD / cable-knot checks passed",
+    "torch_roll_rad": 0.0,
+    "base_position_local_m": [
+      -0.5,
+      0.0,
+      0.018
+    ],
+    "robot_base_transform_cell": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -0.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.018
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "knots": 412,
+    "continuous_collision_proof": false,
+    "program_transform_applies_to": "every robot/torch CAD link, part, weld contact and dresspack; not just camera or marker"
+  },
+  "root_gap_m": 0.0003,
+  "fit_up_scope": "selected 0.3 mm close fit-up for these 3 mm training plates; not a universal WPS or qualified production tolerance",
+  "process_control_v7": {
+    "version": 1,
+    "end_feed_floor": 0.02,
+    "end_power_floor": 0.2,
+    "end_power_speed_exponent": 0.65,
+    "acceleration_feed_follow": true,
+    "acceleration_feed_floor": 0.1,
+    "ignition_feed_start": 0.25,
+    "ignition_feed_end": 0.1,
+    "ignition_power_start": null,
+    "scope": "prescribed programmable process envelope; not a qualified hardware synergic line or WPS"
+  }
+}

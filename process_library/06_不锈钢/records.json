@@ -1,0 +1,996 @@
+{
+  "source": [
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 71
+    },
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 73
+    },
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 74
+    }
+  ],
+  "operating_curves": [
+    {
+      "id": "lincoln-ss-sc-035-01",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 120,
+      "wfs_m_min_printed": 3.0,
+      "wfs_m_min": 3.0,
+      "current_A": 55,
+      "voltage_V": [
+        19,
+        20
+      ],
+      "deposition_lb_per_h": 2.0,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-035-02",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 150,
+      "wfs_m_min_printed": 3.8,
+      "wfs_m_min": 3.8,
+      "current_A": 75,
+      "voltage_V": [
+        19,
+        20
+      ],
+      "deposition_lb_per_h": 2.5,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-035-03",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 180,
+      "wfs_m_min_printed": 4.6,
+      "wfs_m_min": 4.6,
+      "current_A": 85,
+      "voltage_V": [
+        19,
+        20
+      ],
+      "deposition_lb_per_h": 3.0,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-035-04",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 205,
+      "wfs_m_min_printed": 5.2,
+      "wfs_m_min": 5.2,
+      "current_A": 95,
+      "voltage_V": [
+        19,
+        20
+      ],
+      "deposition_lb_per_h": 3.4,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-035-05",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 230,
+      "wfs_m_min_printed": 5.8,
+      "wfs_m_min": 5.8,
+      "current_A": 105,
+      "voltage_V": [
+        20,
+        21
+      ],
+      "deposition_lb_per_h": 3.9,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-035-06",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 275,
+      "wfs_m_min_printed": 6.9,
+      "wfs_m_min": 6.9,
+      "current_A": 110,
+      "voltage_V": [
+        20,
+        21
+      ],
+      "deposition_lb_per_h": 4.6,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-035-07",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 300,
+      "wfs_m_min_printed": 7.6,
+      "wfs_m_min": 7.6,
+      "current_A": 125,
+      "voltage_V": [
+        20,
+        21
+      ],
+      "deposition_lb_per_h": 5.0,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-035-08",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 325,
+      "wfs_m_min_printed": 8.3,
+      "wfs_m_min": 8.3,
+      "current_A": 130,
+      "voltage_V": [
+        20,
+        21
+      ],
+      "deposition_lb_per_h": 5.4,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-035-09",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 350,
+      "wfs_m_min_printed": 8.9,
+      "wfs_m_min": 8.9,
+      "current_A": 140,
+      "voltage_V": [
+        21,
+        22
+      ],
+      "deposition_lb_per_h": 5.9,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-035-10",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 375,
+      "wfs_m_min_printed": 9.5,
+      "wfs_m_min": 9.5,
+      "current_A": 150,
+      "voltage_V": [
+        21,
+        22
+      ],
+      "deposition_lb_per_h": 6.3,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-035-11",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 400,
+      "wfs_m_min_printed": 10.2,
+      "wfs_m_min": 10.2,
+      "current_A": 160,
+      "voltage_V": [
+        22,
+        23
+      ],
+      "deposition_lb_per_h": 6.7,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-035-12",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 425,
+      "wfs_m_min_printed": 10.8,
+      "wfs_m_min": 10.8,
+      "current_A": 170,
+      "voltage_V": [
+        22,
+        23
+      ],
+      "deposition_lb_per_h": 7.1,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-045-01",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 1.1,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.461,
+      "wfs_in_per_min": 100,
+      "wfs_m_min_printed": 2.5,
+      "wfs_m_min": 2.5,
+      "current_A": 100,
+      "voltage_V": [
+        19,
+        20
+      ],
+      "deposition_lb_per_h": 2.8,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-045-02",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 1.1,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.461,
+      "wfs_in_per_min": 125,
+      "wfs_m_min_printed": 3.2,
+      "wfs_m_min": 3.2,
+      "current_A": 120,
+      "voltage_V": [
+        19,
+        20
+      ],
+      "deposition_lb_per_h": 3.5,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-045-03",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 1.1,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.461,
+      "wfs_in_per_min": 160,
+      "wfs_m_min_printed": 3.8,
+      "wfs_m_min": 4.06,
+      "current_A": 135,
+      "voltage_V": 21,
+      "deposition_lb_per_h": 4.2,
+      "wfs_print_check": "printed metre value disagrees with in/min x 0.0254; wfs_m_min uses the inch speed"
+    },
+    {
+      "id": "lincoln-ss-sc-045-04",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 1.1,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.461,
+      "wfs_in_per_min": 175,
+      "wfs_m_min_printed": 4.4,
+      "wfs_m_min": 4.4,
+      "current_A": 140,
+      "voltage_V": 21,
+      "deposition_lb_per_h": 4.8,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-045-05",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 1.1,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.461,
+      "wfs_in_per_min": 220,
+      "wfs_m_min_printed": 5.6,
+      "wfs_m_min": 5.6,
+      "current_A": 170,
+      "voltage_V": 22,
+      "deposition_lb_per_h": 6.1,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-045-06",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 1.1,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.461,
+      "wfs_in_per_min": 250,
+      "wfs_m_min_printed": 6.4,
+      "wfs_m_min": 6.4,
+      "current_A": 175,
+      "voltage_V": [
+        22,
+        23
+      ],
+      "deposition_lb_per_h": 6.9,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-sc-045-07",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "short_circuit",
+      "wire_diameter_mm": 1.1,
+      "polarity": "DCEP",
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "electrode_weight_lb_per_1000in": 0.461,
+      "wfs_in_per_min": 275,
+      "wfs_m_min_printed": 7.0,
+      "wfs_m_min": 7.0,
+      "current_A": 185,
+      "voltage_V": [
+        22,
+        23
+      ],
+      "deposition_lb_per_h": 7.6,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-spray-035-01",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "axial_spray",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 16,
+      "gas": "98% Ar / 2% O2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 400,
+      "wfs_m_min_printed": 10.2,
+      "wfs_m_min": 10.2,
+      "current_A": 180,
+      "voltage_V": 23,
+      "deposition_lb_per_h": 6.7,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-spray-035-02",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "axial_spray",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 16,
+      "gas": "98% Ar / 2% O2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 425,
+      "wfs_m_min_printed": 10.8,
+      "wfs_m_min": 10.8,
+      "current_A": 190,
+      "voltage_V": 24,
+      "deposition_lb_per_h": 7.1,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-spray-035-03",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "axial_spray",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 16,
+      "gas": "98% Ar / 2% O2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 450,
+      "wfs_m_min_printed": 11.4,
+      "wfs_m_min": 11.4,
+      "current_A": 200,
+      "voltage_V": 24,
+      "deposition_lb_per_h": 7.5,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-spray-035-04",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "axial_spray",
+      "wire_diameter_mm": 0.9,
+      "polarity": "DCEP",
+      "ctwd_mm": 16,
+      "gas": "98% Ar / 2% O2",
+      "electrode_weight_lb_per_1000in": 0.279,
+      "wfs_in_per_min": 475,
+      "wfs_m_min_printed": 12.1,
+      "wfs_m_min": 12.1,
+      "current_A": 210,
+      "voltage_V": 25,
+      "deposition_lb_per_h": 8.0,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-spray-045-01",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "axial_spray",
+      "wire_diameter_mm": 1.1,
+      "polarity": "DCEP",
+      "ctwd_mm": 19,
+      "gas": "98% Ar / 2% O2",
+      "electrode_weight_lb_per_1000in": 0.461,
+      "wfs_in_per_min": 240,
+      "wfs_m_min_printed": 6.1,
+      "wfs_m_min": 6.1,
+      "current_A": 195,
+      "voltage_V": 24,
+      "deposition_lb_per_h": 6.6,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-spray-045-02",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "axial_spray",
+      "wire_diameter_mm": 1.1,
+      "polarity": "DCEP",
+      "ctwd_mm": 19,
+      "gas": "98% Ar / 2% O2",
+      "electrode_weight_lb_per_1000in": 0.461,
+      "wfs_in_per_min": 260,
+      "wfs_m_min_printed": 6.6,
+      "wfs_m_min": 6.6,
+      "current_A": 230,
+      "voltage_V": 25,
+      "deposition_lb_per_h": 7.2,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-spray-045-03",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "axial_spray",
+      "wire_diameter_mm": 1.1,
+      "polarity": "DCEP",
+      "ctwd_mm": 19,
+      "gas": "98% Ar / 2% O2",
+      "electrode_weight_lb_per_1000in": 0.461,
+      "wfs_in_per_min": 300,
+      "wfs_m_min_printed": 7.6,
+      "wfs_m_min": 7.6,
+      "current_A": 240,
+      "voltage_V": 25,
+      "deposition_lb_per_h": 8.3,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-spray-045-04",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "axial_spray",
+      "wire_diameter_mm": 1.1,
+      "polarity": "DCEP",
+      "ctwd_mm": 19,
+      "gas": "98% Ar / 2% O2",
+      "electrode_weight_lb_per_1000in": 0.461,
+      "wfs_in_per_min": 325,
+      "wfs_m_min_printed": 8.3,
+      "wfs_m_min": 8.3,
+      "current_A": 250,
+      "voltage_V": 26,
+      "deposition_lb_per_h": 9.0,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-spray-045-05",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "axial_spray",
+      "wire_diameter_mm": 1.1,
+      "polarity": "DCEP",
+      "ctwd_mm": 19,
+      "gas": "98% Ar / 2% O2",
+      "electrode_weight_lb_per_1000in": 0.461,
+      "wfs_in_per_min": 360,
+      "wfs_m_min_printed": 9.1,
+      "wfs_m_min": 9.1,
+      "current_A": 260,
+      "voltage_V": 26,
+      "deposition_lb_per_h": 10.0,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-spray-116-01",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "axial_spray",
+      "wire_diameter_mm": 1.6,
+      "polarity": "DCEP",
+      "ctwd_mm": 19,
+      "gas": "98% Ar / 2% O2",
+      "electrode_weight_lb_per_1000in": 0.876,
+      "wfs_in_per_min": 175,
+      "wfs_m_min_printed": 4.4,
+      "wfs_m_min": 4.4,
+      "current_A": 260,
+      "voltage_V": 26,
+      "deposition_lb_per_h": 9.2,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-spray-116-02",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "axial_spray",
+      "wire_diameter_mm": 1.6,
+      "polarity": "DCEP",
+      "ctwd_mm": 19,
+      "gas": "98% Ar / 2% O2",
+      "electrode_weight_lb_per_1000in": 0.876,
+      "wfs_in_per_min": 200,
+      "wfs_m_min_printed": 5.1,
+      "wfs_m_min": 5.1,
+      "current_A": 310,
+      "voltage_V": 29,
+      "deposition_lb_per_h": 10.5,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-spray-116-03",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "axial_spray",
+      "wire_diameter_mm": 1.6,
+      "polarity": "DCEP",
+      "ctwd_mm": 19,
+      "gas": "98% Ar / 2% O2",
+      "electrode_weight_lb_per_1000in": 0.876,
+      "wfs_in_per_min": 250,
+      "wfs_m_min_printed": 6.4,
+      "wfs_m_min": 6.4,
+      "current_A": 330,
+      "voltage_V": 29,
+      "deposition_lb_per_h": 13.1,
+      "wfs_print_check": "ok"
+    },
+    {
+      "id": "lincoln-ss-spray-116-04",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "axial_spray",
+      "wire_diameter_mm": 1.6,
+      "polarity": "DCEP",
+      "ctwd_mm": 19,
+      "gas": "98% Ar / 2% O2",
+      "electrode_weight_lb_per_1000in": 0.876,
+      "wfs_in_per_min": 275,
+      "wfs_m_min_printed": 4.0,
+      "wfs_m_min": 6.98,
+      "current_A": 360,
+      "voltage_V": 31,
+      "deposition_lb_per_h": 14.4,
+      "wfs_print_check": "printed metre value disagrees with in/min x 0.0254; wfs_m_min uses the inch speed"
+    },
+    {
+      "id": "lincoln-ss-spray-116-05",
+      "filler": "Blue Max ERXXXLSi",
+      "mode": "axial_spray",
+      "wire_diameter_mm": 1.6,
+      "polarity": "DCEP",
+      "ctwd_mm": 19,
+      "gas": "98% Ar / 2% O2",
+      "electrode_weight_lb_per_1000in": 0.876,
+      "wfs_in_per_min": 300,
+      "wfs_m_min_printed": 7.6,
+      "wfs_m_min": 7.6,
+      "current_A": 390,
+      "voltage_V": 32,
+      "deposition_lb_per_h": 15.8,
+      "wfs_print_check": "ok"
+    }
+  ],
+  "short_circuit_fillets_0p9": [
+    {
+      "id": "lincoln-ss-fillet-035-01",
+      "filler": "Blue Max MIG stainless",
+      "mode": "short_circuit",
+      "joint": "horizontal, flat and vertical-down fillet",
+      "position_note": "push angle 5 to 20 degrees",
+      "wire_diameter_mm": 0.9,
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "gas_flow_L_min": 14,
+      "polarity": "DCEP",
+      "thickness_label": "18 ga",
+      "thickness_mm": 1,
+      "wfs_m_min": [
+        3.0,
+        3.8
+      ],
+      "voltage_V": [
+        19,
+        20
+      ],
+      "current_A": [
+        55,
+        75
+      ],
+      "travel_m_min": [
+        0.25,
+        0.41
+      ]
+    },
+    {
+      "id": "lincoln-ss-fillet-035-02",
+      "filler": "Blue Max MIG stainless",
+      "mode": "short_circuit",
+      "joint": "horizontal, flat and vertical-down fillet",
+      "position_note": "push angle 5 to 20 degrees",
+      "wire_diameter_mm": 0.9,
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "gas_flow_L_min": 14,
+      "polarity": "DCEP",
+      "thickness_label": "16 ga",
+      "thickness_mm": 1.5,
+      "wfs_m_min": [
+        4.6,
+        5.2
+      ],
+      "voltage_V": [
+        19,
+        20
+      ],
+      "current_A": [
+        85,
+        95
+      ],
+      "travel_m_min": [
+        0.38,
+        0.56
+      ]
+    },
+    {
+      "id": "lincoln-ss-fillet-035-03",
+      "filler": "Blue Max MIG stainless",
+      "mode": "short_circuit",
+      "joint": "horizontal, flat and vertical-down fillet",
+      "position_note": "push angle 5 to 20 degrees",
+      "wire_diameter_mm": 0.9,
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "gas_flow_L_min": 14,
+      "polarity": "DCEP",
+      "thickness_label": "14 ga",
+      "thickness_mm": 2,
+      "wfs_m_min": [
+        5.8,
+        7.0
+      ],
+      "voltage_V": [
+        20,
+        21
+      ],
+      "current_A": [
+        105,
+        110
+      ],
+      "travel_m_min": [
+        0.46,
+        0.53
+      ]
+    },
+    {
+      "id": "lincoln-ss-fillet-035-04",
+      "filler": "Blue Max MIG stainless",
+      "mode": "short_circuit",
+      "joint": "horizontal, flat and vertical-down fillet",
+      "position_note": "push angle 5 to 20 degrees",
+      "wire_diameter_mm": 0.9,
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "gas_flow_L_min": 14,
+      "polarity": "DCEP",
+      "thickness_label": "12 ga",
+      "thickness_mm": 3,
+      "wfs_m_min": [
+        7.6,
+        8.3
+      ],
+      "voltage_V": [
+        20,
+        21
+      ],
+      "current_A": [
+        125,
+        130
+      ],
+      "travel_m_min": [
+        0.38,
+        0.53
+      ]
+    },
+    {
+      "id": "lincoln-ss-fillet-035-05",
+      "filler": "Blue Max MIG stainless",
+      "mode": "short_circuit",
+      "joint": "horizontal, flat and vertical-down fillet",
+      "position_note": "push angle 5 to 20 degrees",
+      "wire_diameter_mm": 0.9,
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "gas_flow_L_min": 14,
+      "polarity": "DCEP",
+      "thickness_label": "10 ga",
+      "thickness_mm": 4,
+      "wfs_m_min": [
+        7.6,
+        8.3
+      ],
+      "voltage_V": [
+        20,
+        21
+      ],
+      "current_A": [
+        125,
+        130
+      ],
+      "travel_m_min": [
+        0.36,
+        0.51
+      ]
+    },
+    {
+      "id": "lincoln-ss-fillet-035-06",
+      "filler": "Blue Max MIG stainless",
+      "mode": "short_circuit",
+      "joint": "horizontal, flat and vertical-down fillet",
+      "position_note": "push angle 5 to 20 degrees",
+      "wire_diameter_mm": 0.9,
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "gas_flow_L_min": 14,
+      "polarity": "DCEP",
+      "thickness_label": "3/16 in",
+      "thickness_mm": 5,
+      "wfs_m_min": [
+        8.9,
+        9.5
+      ],
+      "voltage_V": [
+        21,
+        22
+      ],
+      "current_A": [
+        140,
+        150
+      ],
+      "travel_m_min": [
+        0.46,
+        0.56
+      ]
+    },
+    {
+      "id": "lincoln-ss-fillet-035-07",
+      "filler": "Blue Max MIG stainless",
+      "mode": "short_circuit",
+      "joint": "horizontal, flat and vertical-down fillet",
+      "position_note": "push angle 5 to 20 degrees",
+      "wire_diameter_mm": 0.9,
+      "ctwd_mm": 13,
+      "gas": "90% He / 7.5% Ar / 2.5% CO2",
+      "gas_flow_L_min": 14,
+      "polarity": "DCEP",
+      "thickness_label": "1/4 in",
+      "thickness_mm": 6,
+      "wfs_m_min": [
+        10.2,
+        10.8
+      ],
+      "voltage_V": [
+        22,
+        23
+      ],
+      "current_A": [
+        160,
+        170
+      ],
+      "travel_m_min": [
+        0.3,
+        0.33
+      ]
+    }
+  ],
+  "pulse_packages_powerwave_455": [
+    {
+      "id": "lincoln-ss-pulse-pw455-01",
+      "package": "Power Wave 455 pulsed spray",
+      "mode_selector": 62,
+      "filler": "Blue Max GMAW stainless",
+      "wire_diameter_mm": 1.1,
+      "joint": "flat or horizontal fillet",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "98% Ar / 2% O2",
+      "gas_flow_L_min": [
+        12,
+        19
+      ],
+      "drag_angle_deg": [
+        0,
+        5
+      ],
+      "trim": 1.0,
+      "thickness_label": "14 ga",
+      "thickness_mm": 2,
+      "leg_size_mm": null,
+      "wfs_m_min": 3.8,
+      "deposition_lb_per_h": 4.2,
+      "note": "Out of position: start from the settings for one thickness smaller. Current and voltage are not printed."
+    },
+    {
+      "id": "lincoln-ss-pulse-pw455-02",
+      "package": "Power Wave 455 pulsed spray",
+      "mode_selector": 63,
+      "filler": "Blue Max GMAW stainless",
+      "wire_diameter_mm": 1.1,
+      "joint": "flat or horizontal fillet",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "98% Ar / 2% O2",
+      "gas_flow_L_min": [
+        12,
+        19
+      ],
+      "drag_angle_deg": [
+        0,
+        5
+      ],
+      "trim": 1.0,
+      "thickness_label": "12 ga",
+      "thickness_mm": 3,
+      "leg_size_mm": null,
+      "wfs_m_min": 4.6,
+      "deposition_lb_per_h": 5.0,
+      "note": "Out of position: start from the settings for one thickness smaller. Current and voltage are not printed."
+    },
+    {
+      "id": "lincoln-ss-pulse-pw455-03",
+      "package": "Power Wave 455 pulsed spray",
+      "mode_selector": 65,
+      "filler": "Blue Max GMAW stainless",
+      "wire_diameter_mm": 1.1,
+      "joint": "flat or horizontal fillet",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "98% Ar / 2% O2",
+      "gas_flow_L_min": [
+        12,
+        19
+      ],
+      "drag_angle_deg": [
+        0,
+        5
+      ],
+      "trim": 1.0,
+      "thickness_label": "3/16 in",
+      "thickness_mm": 5,
+      "leg_size_mm": null,
+      "wfs_m_min": 5.0,
+      "deposition_lb_per_h": 5.5,
+      "note": "Out of position: start from the settings for one thickness smaller. Current and voltage are not printed."
+    },
+    {
+      "id": "lincoln-ss-pulse-pw455-04",
+      "package": "Power Wave 455 pulsed spray",
+      "mode_selector": 66,
+      "filler": "Blue Max GMAW stainless",
+      "wire_diameter_mm": 1.1,
+      "joint": "flat or horizontal fillet",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "98% Ar / 2% O2",
+      "gas_flow_L_min": [
+        12,
+        19
+      ],
+      "drag_angle_deg": [
+        0,
+        5
+      ],
+      "trim": 1.0,
+      "thickness_label": "1/4 in",
+      "thickness_mm": 6,
+      "leg_size_mm": 4.8,
+      "wfs_m_min": 7.0,
+      "deposition_lb_per_h": 7.6,
+      "note": "Out of position: start from the settings for one thickness smaller. Current and voltage are not printed."
+    },
+    {
+      "id": "lincoln-ss-pulse-pw455-05",
+      "package": "Power Wave 455 pulsed spray",
+      "mode_selector": 67,
+      "filler": "Blue Max GMAW stainless",
+      "wire_diameter_mm": 1.1,
+      "joint": "flat or horizontal fillet",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "98% Ar / 2% O2",
+      "gas_flow_L_min": [
+        12,
+        19
+      ],
+      "drag_angle_deg": [
+        0,
+        5
+      ],
+      "trim": 1.0,
+      "thickness_label": "5/16 in",
+      "thickness_mm": 8,
+      "leg_size_mm": 6.4,
+      "wfs_m_min": 7.6,
+      "deposition_lb_per_h": 8.3,
+      "note": "Out of position: start from the settings for one thickness smaller. Current and voltage are not printed."
+    }
+  ]
+}

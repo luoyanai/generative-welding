@@ -1,0 +1,240 @@
+{
+  "source_project": "generative_welding",
+  "release_date": "2026-11-27",
+  "python_files": [
+    {
+      "file": "add_grid_fixture.py",
+      "sha256": "d1cbdb35bd0ca476f2ffa19aaab4a97f72e2bd68a063184ad06492ab143cbb2e",
+      "original_sha256": "d1cbdb35bd0ca476f2ffa19aaab4a97f72e2bd68a063184ad06492ab143cbb2e"
+    },
+    {
+      "file": "bind_closed_pipe_surface_v8.py",
+      "sha256": "b4410b7a84368a935776a1a5442c07382e7c2ce8335618997ac833fe75cf1893",
+      "original_sha256": "b4410b7a84368a935776a1a5442c07382e7c2ce8335618997ac833fe75cf1893"
+    },
+    {
+      "file": "build_closed_pipe_surface_v8.py",
+      "sha256": "66243dd0823218110dd57024b68dd2049eb3406db42ce6bdf6b76fdb2a9d023c",
+      "original_sha256": "66243dd0823218110dd57024b68dd2049eb3406db42ce6bdf6b76fdb2a9d023c"
+    },
+    {
+      "file": "build_thermal_3d_v7.py",
+      "sha256": "00d8c757f3e915ef32750edad75dc7a7d0e7067535190340e1f7e2a90ae56b55",
+      "original_sha256": "00d8c757f3e915ef32750edad75dc7a7d0e7067535190340e1f7e2a90ae56b55"
+    },
+    {
+      "file": "capillary_fusion_v7.py",
+      "sha256": "748ddba15f5d56118d7c685564ef9066a48c3d83435b526b545fb40d894cc20d",
+      "original_sha256": "748ddba15f5d56118d7c685564ef9066a48c3d83435b526b545fb40d894cc20d"
+    },
+    {
+      "file": "closed_pipe_surface_v8.py",
+      "sha256": "b8d3c1379be7024593e20c0b51e7f189782d1cd730e78d6fa6a41e1744743098",
+      "original_sha256": "b8d3c1379be7024593e20c0b51e7f189782d1cd730e78d6fa6a41e1744743098"
+    },
+    {
+      "file": "control.py",
+      "sha256": "7355d993b8af2fd84dc3fcff48024d31423a3f79e01ac1c393b186cebe13803e",
+      "original_sha256": "7355d993b8af2fd84dc3fcff48024d31423a3f79e01ac1c393b186cebe13803e"
+    },
+    {
+      "file": "enrich_catalog.py",
+      "sha256": "9c147b9f7e62e0f6f219548feba03ca4074d04ac8bb20d90a3618c52d97abbda",
+      "original_sha256": "9c147b9f7e62e0f6f219548feba03ca4074d04ac8bb20d90a3618c52d97abbda"
+    },
+    {
+      "file": "export_assets.py",
+      "sha256": "704e98a5f2c6c24d8bc2242ddb3816e9da1e4c9471d922da319b6893bf20b300",
+      "original_sha256": "704e98a5f2c6c24d8bc2242ddb3816e9da1e4c9471d922da319b6893bf20b300"
+    },
+    {
+      "file": "generate.py",
+      "sha256": "c92f155a965e810fdd67ad87eeadb941d34de0de2b64cf15595269aa85f3f07e",
+      "original_sha256": "c92f155a965e810fdd67ad87eeadb941d34de0de2b64cf15595269aa85f3f07e"
+    },
+    {
+      "file": "liquid_pool_budget_v7.py",
+      "sha256": "650c3d884c5bc81d96585fb1e38fe00b9fb7bd681afc214fb3fa12c748466f89",
+      "original_sha256": "650c3d884c5bc81d96585fb1e38fe00b9fb7bd681afc214fb3fa12c748466f89"
+    },
+    {
+      "file": "melt_connectivity_3d.py",
+      "sha256": "3587fe3d4cad371d74ec1683948ee81875546387a88014b06b9bfaa5b3bafa6f",
+      "original_sha256": "3587fe3d4cad371d74ec1683948ee81875546387a88014b06b9bfaa5b3bafa6f"
+    },
+    {
+      "file": "phase_field_v7.py",
+      "sha256": "15aa29fd8ef0f234db6d14a5e43e4bf773131cf5d44a991f1054415e963db6f2",
+      "original_sha256": "15aa29fd8ef0f234db6d14a5e43e4bf773131cf5d44a991f1054415e963db6f2"
+    },
+    {
+      "file": "plan_catalog.py",
+      "sha256": "eaada45cb6e417e8e2c17abf94fa3375d51b808db705cc0daa1a55cdf8d79e2e",
+      "original_sha256": "0e18f12850379f15b84b08754cbe5a287358b4d783d6c6d834d493c7374275e0"
+    },
+    {
+      "file": "prepare_physics_asset.py",
+      "sha256": "e5d1756bdf8293c3954dae3c41b9f7cd8659bbb5dea587d4bfaec0ece2a3aa35",
+      "original_sha256": "9e087d6b644ac58ee2a8cea5c76c20ca54ff9793c722d79d67e359b0fde7afcb"
+    },
+    {
+      "file": "project_paths.py",
+      "sha256": "49d6e83c666e9c3dda2d363410ff815e5d9bcf9ad4667f6c2c0602d9c7e2efbe",
+      "original_sha256": null
+    },
+    {
+      "file": "render_training_showcase.py",
+      "sha256": "78b514316beed887486c968a18189708a60d73a3d2d1e68183b8d964def9e1a2",
+      "original_sha256": "78b514316beed887486c968a18189708a60d73a3d2d1e68183b8d964def9e1a2"
+    },
+    {
+      "file": "render_training_showcase_v5.py",
+      "sha256": "26700182e9bb387ea0802fb417614899b1dc53b99316b63409c23dea644b8bed",
+      "original_sha256": "26700182e9bb387ea0802fb417614899b1dc53b99316b63409c23dea644b8bed"
+    },
+    {
+      "file": "replan_overhead_upright_v7.py",
+      "sha256": "ec93f413cad9ab5fd03e83a28493f9bd7317ae46dd2f0cf4997b794707e3b5b8",
+      "original_sha256": "754c934d23033a37be195d9b1b9d1e0e77e481766e0bdad5a3e900fe78b2663b"
+    },
+    {
+      "file": "showcase_factory.py",
+      "sha256": "dc3ddc35be87a9b05c427fad89cc0dd6f4a5f6bf0e6961ff6c211369bf8ebad6",
+      "original_sha256": "dc3ddc35be87a9b05c427fad89cc0dd6f4a5f6bf0e6961ff6c211369bf8ebad6"
+    },
+    {
+      "file": "showcase_factory_v5.py",
+      "sha256": "43a8cd1e6a6409d73f02d4f0971c1fc6e4f3e53861d2ebca0f0549a5e81e256f",
+      "original_sha256": "fbfee88d29fa90dd3b6b19fa04bd20eeb1cdd9b04fd507c0f3c2ffb9f7352c7d"
+    },
+    {
+      "file": "showcase_fusion_surface_v7.py",
+      "sha256": "1283c4c6e4907fe1eb9d8ca88a7bcec503992dc2dfc1783c4b974e6563087ac5",
+      "original_sha256": "1283c4c6e4907fe1eb9d8ca88a7bcec503992dc2dfc1783c4b974e6563087ac5"
+    },
+    {
+      "file": "showcase_motion.py",
+      "sha256": "9117ad4e5913a0e95161141db7367a412a26222c53b7d2d16035b2aad50fdbcb",
+      "original_sha256": "2971561a5dbb00fa9a88f7120d4519147672cb08e1e44af6f4ef39e31df14de6"
+    },
+    {
+      "file": "showcase_motion_v5.py",
+      "sha256": "deea3d21761bd93c9d918e919be811269e1510adeacb939d616c040a3ca9ab15",
+      "original_sha256": "4967c381aa5f1672d7918a9fb89c8d04d9e29f69b769806bf9af47bdf9e34f38"
+    },
+    {
+      "file": "showcase_motion_v6.py",
+      "sha256": "66013869f0e1e04ef942a1e07d56f3a0676abd3eeb0907234d7b7012449a3c62",
+      "original_sha256": "c7bb8046751fbd9c484cf7ce8fee70aa2f2d620c54c095c1cf51dc09c9b45cdb"
+    },
+    {
+      "file": "showcase_process_controls_v7.py",
+      "sha256": "9b2a5329bd4a8c3c78b76ae24ab436540a082d70ffcacb98a3be656c110ec632",
+      "original_sha256": "9b2a5329bd4a8c3c78b76ae24ab436540a082d70ffcacb98a3be656c110ec632"
+    },
+    {
+      "file": "showcase_spatter_collisions_v7.py",
+      "sha256": "913c7934d08cefd0bb3bc16b38125158fd444ebb6290371116d3f1101066f1f3",
+      "original_sha256": "913c7934d08cefd0bb3bc16b38125158fd444ebb6290371116d3f1101066f1f3"
+    },
+    {
+      "file": "showcase_v5_audit.py",
+      "sha256": "7ffacc37585ce57696e3180dd84fb673ea40c181e3c19565aaef485ebeb39c50",
+      "original_sha256": "7ffacc37585ce57696e3180dd84fb673ea40c181e3c19565aaef485ebeb39c50"
+    },
+    {
+      "file": "showcase_v6_audit.py",
+      "sha256": "40395a2ed0f43e0aab3f222a86d965e4fe7d9a8077a7ecd0f269e9bbe2a6549e",
+      "original_sha256": "40395a2ed0f43e0aab3f222a86d965e4fe7d9a8077a7ecd0f269e9bbe2a6549e"
+    },
+    {
+      "file": "showcase_welding_fx.py",
+      "sha256": "67b497e78272a3c82fb604e3518e66d60e868971f606e5c5653053b8955a3593",
+      "original_sha256": "67b497e78272a3c82fb604e3518e66d60e868971f606e5c5653053b8955a3593"
+    },
+    {
+      "file": "showcase_welding_fx_v5.py",
+      "sha256": "485593a5de0bc9888226474a0d4314b7a08fcf6c47239b8134c46f5dd971dde3",
+      "original_sha256": "485593a5de0bc9888226474a0d4314b7a08fcf6c47239b8134c46f5dd971dde3"
+    },
+    {
+      "file": "thermal_process_v5.py",
+      "sha256": "93f04bca783dcef2170541915bb1acecfab7e00aca44e8bad0dd8a446b671795",
+      "original_sha256": "93f04bca783dcef2170541915bb1acecfab7e00aca44e8bad0dd8a446b671795"
+    },
+    {
+      "file": "thermal_process_v6.py",
+      "sha256": "05c0af1a411af3c1b28f01204030e946df81704e57fc6f35f863dd372ec742f3",
+      "original_sha256": "05c0af1a411af3c1b28f01204030e946df81704e57fc6f35f863dd372ec742f3"
+    },
+    {
+      "file": "train_isaac.py",
+      "sha256": "d4be67d6f715b19ca2d69deb7422be9d38dfdf976c05348d79f09c9dcdb242f7",
+      "original_sha256": "e277ea735ef5fdd792b97d86c4d16d46b9af68e0dbbea8e711acab2f1ec4fc32"
+    },
+    {
+      "file": "training_film.py",
+      "sha256": "973d86fbf94df37e0153e6e054ce9f52d09c7e464f4f261a8e835c1f42caded4",
+      "original_sha256": "973d86fbf94df37e0153e6e054ce9f52d09c7e464f4f261a8e835c1f42caded4"
+    },
+    {
+      "file": "validate_fusion_v7.py",
+      "sha256": "cca61b6afe26260332f3660ec3b9a5311dbd80e97bb327b58a0e5127fa3f0b66",
+      "original_sha256": "cca61b6afe26260332f3660ec3b9a5311dbd80e97bb327b58a0e5127fa3f0b66"
+    },
+    {
+      "file": "validate_rollouts.py",
+      "sha256": "b0c38819f2a0d05bf8962191b084c0d8137a5a0794064cb5f3cf0bb24948a17e",
+      "original_sha256": "21a0c89b100ce4ad37d8d6907d771fd70e6d3f9176d48d7db74a3dca87952c12"
+    },
+    {
+      "file": "validate_selected_generation_v7.py",
+      "sha256": "1b07d89d4597b60eb8e5b8ebbd509c472e58dfab6c2f39d3c7ce056972e8cc14",
+      "original_sha256": "4685ada5ff26e3911d096cd1c6299ce2fe9b536e408833cb444cedba61d8debb"
+    },
+    {
+      "file": "validate_weld_pool_3d.py",
+      "sha256": "f1ab32083895e5950313799cc8bc769eb49f325e98892b8948ce474adaee6db6",
+      "original_sha256": "f1ab32083895e5950313799cc8bc769eb49f325e98892b8948ce474adaee6db6"
+    },
+    {
+      "file": "verify_process_only_motion_v7.py",
+      "sha256": "9bc7a15da358d5bbcd0f1efc0f51afd5354b9f3cbf6ea7fc77b53ffaed133bb9",
+      "original_sha256": "9bc7a15da358d5bbcd0f1efc0f51afd5354b9f3cbf6ea7fc77b53ffaed133bb9"
+    },
+    {
+      "file": "weld_pool_3d.py",
+      "sha256": "dfa3c80a725472a26786547c36335d8adaa7ca6609061f7af5a10c246eafda55",
+      "original_sha256": "dfa3c80a725472a26786547c36335d8adaa7ca6609061f7af5a10c246eafda55"
+    },
+    {
+      "file": "weld_spatter_v7.py",
+      "sha256": "73fbec03920cf9ce5b29da926e7d12681f091e5483d7c5d43304867131df81cf",
+      "original_sha256": "73fbec03920cf9ce5b29da926e7d12681f091e5483d7c5d43304867131df81cf"
+    },
+    {
+      "file": "weld_volume_geometry.py",
+      "sha256": "a2480c507b2bbadb77f70bb587bf96cb16cdc7584466b4894af9914e23ca6233",
+      "original_sha256": "a2480c507b2bbadb77f70bb587bf96cb16cdc7584466b4894af9914e23ca6233"
+    }
+  ],
+  "data": {
+    "parts": 40,
+    "parts_v5": 22
+  },
+  "omitted": [
+    "GPU caches",
+    "training checkpoints",
+    "videos and rendered frames",
+    "local workshop photographs",
+    "robot CAD (separate repository)",
+    "environment installations",
+    "editor/version-specific movie assembly intermediates"
+  ],
+  "modifications": [
+    "Configurable WELDING_CELL_ROOT for external robot assets",
+    "Removed machine-local reference photo paths",
+    "Portable output-directory creation for two validation scripts",
+    "Release README, requirements and attribution"
+  ]
+}

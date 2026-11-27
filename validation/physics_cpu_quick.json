@@ -1,0 +1,256 @@
+{
+  "arch": "cpu",
+  "taichi_version": "1.7.4",
+  "tests": 16,
+  "passed": 16,
+  "failed": 0,
+  "results": [
+    {
+      "test": "enthalpy_inverse_latent_budget",
+      "status": "pass",
+      "metrics": {
+        "max_inverse_error_K": 0.00016718750021027518,
+        "latent_budget_J_kg": 270000.0,
+        "samples": 1007
+      },
+      "error": null,
+      "elapsed_s": 0.6463518860000477
+    },
+    {
+      "test": "two_cell_face_balance",
+      "status": "pass",
+      "metrics": {
+        "max_cell_energy_error_J": 8.873612955540011e-11,
+        "total_energy_residual_J": 3.069901510733761e-17,
+        "conductance_W_K": 0.051034252362696306
+      },
+      "error": null,
+      "elapsed_s": 2.325563869999314
+    },
+    {
+      "test": "blocked_partial_parent_gap",
+      "status": "pass",
+      "metrics": {
+        "max_forbidden_gap_flux_energy_J": 7.37410132956029e-13,
+        "base_fraction": 0.99,
+        "filler_fraction": 0.0
+      },
+      "error": null,
+      "elapsed_s": 2.4505394640000304
+    },
+    {
+      "test": "ghost_boundary_balance",
+      "status": "pass",
+      "metrics": {
+        "energy_error_J": 1.0335288180840507e-11,
+        "conducted_to_excluded_parent_J": 0.00015676813779717734,
+        "radiation_convection_J": 5.494013764455774e-07
+      },
+      "error": null,
+      "elapsed_s": 2.2901385109998955
+    },
+    {
+      "test": "actual_partial_parent_face_flux",
+      "status": "pass",
+      "metrics": {
+        "parent_fraction": 0.4,
+        "actual_shared_aperture": 1.0,
+        "face_flux_W": -15.310276589963777,
+        "analytic_face_flux_W": -15.310275708808891,
+        "relative_error": 5.7553169041792933e-08,
+        "note": "Tests Cartesian-centre face transmission; does not validate unresolved cut-cell centroid geometry"
+      },
+      "error": null,
+      "elapsed_s": 0.5844321300010051
+    },
+    {
+      "test": "cut_cell_local_cfl",
+      "status": "pass",
+      "metrics": {
+        "cut_fraction": 0.01,
+        "dt_s": 0.0004919333223377665,
+        "unsafe_full_cell_dt_s": 0.0036439506172839505,
+        "local_to_global_dt_ratio": 0.13499999698251486,
+        "energy_relative_residual": 3.469446951953614e-18
+      },
+      "error": null,
+      "elapsed_s": 3.977568317999612
+    },
+    {
+      "test": "fractional_filler_heat_contact",
+      "status": "pass",
+      "metrics": {
+        "filler_cell_fraction": 1e-06,
+        "actual_to_fullface_flux_ratio": 1.0000000778110024e-06,
+        "thermal_contact": true,
+        "full_bond_flag": false,
+        "closure_scope": "unresolved VOF contact area proportional to added fraction; not resolved droplet wetting/flow"
+      },
+      "error": null,
+      "elapsed_s": 0.7587840010000946
+    },
+    {
+      "test": "prescribed_heat_source_center",
+      "status": "pass",
+      "metrics": {
+        "cases": [
+          {
+            "center_m": -0.00065,
+            "absorption_centroid_m": -0.0006499496909082108,
+            "input_energy_J": 9.999999999999982
+          },
+          {
+            "center_m": 0.0012,
+            "absorption_centroid_m": 0.001199671602760401,
+            "input_energy_J": 9.999999999999996
+          }
+        ],
+        "scope": "Resolved Gaussian geometry and normalization; not experimental heat-source calibration"
+      },
+      "error": null,
+      "elapsed_s": 1.2891399419986556
+    },
+    {
+      "test": "source_mass_energy_capacity",
+      "status": "pass",
+      "metrics": {
+        "mass_relative_error": 1.3487785784304147e-16,
+        "energy_relative_error": 0.0,
+        "max_filler_fraction": 0.9999999677863232,
+        "remote_filler_fraction": 0.09900003221367679,
+        "driver_result": {
+          "added_mass": 7.85e-07,
+          "pending_mass": 0.0
+        }
+      },
+      "error": null,
+      "elapsed_s": 0.6943559629999072
+    },
+    {
+      "test": "connected_source_growth",
+      "status": "pass",
+      "metrics": {
+        "new_filler_cells": 49,
+        "detached_cells": 0
+      },
+      "error": null,
+      "elapsed_s": 0.6123928960005287
+    },
+    {
+      "test": "fusion_depth_current_not_peaks",
+      "status": "pass",
+      "metrics": {
+        "max_true_current_connected_depth_m": 0.0005,
+        "invalid_peak_union_depth_m": 0.0015
+      },
+      "error": null,
+      "elapsed_s": 0.0002041829993686406
+    },
+    {
+      "test": "current_3d_bridge_topology",
+      "status": "pass",
+      "metrics": {
+        "empty_gap": false,
+        "hot_wire_bridge": true,
+        "cold_bridge": false,
+        "partial_parent_air_gap": false,
+        "interpretation": "simultaneous thermal bridge candidate, never metallurgical quality proof"
+      },
+      "error": null,
+      "elapsed_s": 0.0007977089990163222
+    },
+    {
+      "test": "fractional_mother_probe_membership",
+      "status": "pass",
+      "metrics": {
+        "partial_parent_retained": true,
+        "actual_air_rejected": true,
+        "wrong_component_rejected": true,
+        "outside_roi_rejected": true
+      },
+      "error": null,
+      "elapsed_s": 6.244399992283434e-05
+    },
+    {
+      "test": "positive_mass_temperature_scaling",
+      "status": "pass",
+      "metrics": {
+        "masses_kg": [
+          1e-06,
+          1e-12,
+          1e-18,
+          1e-24
+        ],
+        "initial_temperature_K": [
+          2000.0,
+          2000.0,
+          2000.0,
+          2000.0
+        ],
+        "final_temperature_K": [
+          1986.0748291015625,
+          1986.0748291015625,
+          1986.0748291015625,
+          1986.0748291015625
+        ],
+        "maximum_temperature_spread_K": 0.0,
+        "per_specimen_energy_relative_residual": [
+          1.2859645267343068e-09,
+          1.2859644337990154e-09,
+          1.2859645678004464e-09,
+          1.2859643288676297e-09
+        ],
+        "smallest_tested_mass_kg": 1e-24,
+        "interpretation": "positive-mass scale invariance of the declared fractional-area closure; zero-mass air still has no material temperature"
+      },
+      "error": null,
+      "elapsed_s": 4.054999285999656
+    },
+    {
+      "test": "explicit_cfl_maximum_principle",
+      "status": "pass",
+      "metrics": {
+        "dt_s": 0.0036439506172839505,
+        "temperature_range_K": [
+          733.0067138671875,
+          820.510009765625
+        ],
+        "energy_relative_residual": 0.0
+      },
+      "error": null,
+      "elapsed_s": 4.021191779998844
+    },
+    {
+      "test": "manufactured_3d_diffusion_refinement",
+      "status": "pass",
+      "metrics": {
+        "levels": [
+          {
+            "dx_m": 0.002,
+            "cells": 5832,
+            "relative_amplitude_L2_error": 0.001181616865610417,
+            "energy_relative_residual": 1.41518965127035e-16
+          },
+          {
+            "dx_m": 0.001,
+            "cells": 46656,
+            "relative_amplitude_L2_error": 0.0002974760622233797,
+            "energy_relative_residual": 1.4151896539001366e-16
+          }
+        ],
+        "observed_orders": [
+          1.9899168383021217
+        ],
+        "analytic_model": "infinite-domain3DGaussian with constantcp/k;1K perturbation keeps nonlinear-material error small",
+        "boundary_influence": "initial boundary perturbation <2e-8K; interior norm excludes boundary layer"
+      },
+      "error": null,
+      "elapsed_s": 8.133586754000135
+    }
+  ],
+  "solver_sha256": "dfa3c80a725472a26786547c36335d8adaa7ca6609061f7af5a10c246eafda55",
+  "validation_sha256": "f1ab32083895e5950313799cc8bc769eb49f325e98892b8948ce474adaee6db6",
+  "connectivity_sha256": "3587fe3d4cad371d74ec1683948ee81875546387a88014b06b9bfaa5b3bafa6f",
+  "sources_unchanged_during_test": true,
+  "scope": "independent analytic/microcase verification of the declared numerical model; no source-size calibration, actual-weld validation, liquid-flow solution or WPS qualification"
+}

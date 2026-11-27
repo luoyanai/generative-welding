@@ -1,0 +1,1002 @@
+{
+  "source": [
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 9,
+      "note": "Table 1 transition currents"
+    },
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 68,
+      "note": "spray fillets and butts"
+    },
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 69,
+      "note": "pulsed fillets"
+    }
+  ],
+  "spray_fillets": [
+    {
+      "id": "lincoln-spray-fillet-01",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "axial_spray",
+      "joint": "flat and horizontal fillet",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_iso14175": "M20",
+      "gas_flow_L_min": [
+        17,
+        21
+      ],
+      "thickness_mm": 5,
+      "leg_size_mm": 4.0,
+      "wire_diameter_mm": 0.9,
+      "wfs_in_per_min": 375,
+      "wfs_m_min": 9.5,
+      "current_A": 195,
+      "travel_in_per_min": 24,
+      "travel_m_min": 0.6,
+      "voltage_V": null,
+      "arc_energy_J_per_mm_eta1": null,
+      "note": "Footnote (3): not a true spray transfer. No voltage is printed in this column."
+    },
+    {
+      "id": "lincoln-spray-fillet-02",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "axial_spray",
+      "joint": "flat and horizontal fillet",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_iso14175": "M20",
+      "gas_flow_L_min": [
+        17,
+        21
+      ],
+      "thickness_mm": 6,
+      "leg_size_mm": 4.8,
+      "wire_diameter_mm": 0.9,
+      "wfs_in_per_min": 400,
+      "wfs_m_min": 10.0,
+      "current_A": 200,
+      "travel_in_per_min": 19,
+      "travel_m_min": 0.48,
+      "voltage_V": 23,
+      "arc_energy_J_per_mm_eta1": 575.0,
+      "note": "Footnote (3): not a true spray transfer."
+    },
+    {
+      "id": "lincoln-spray-fillet-03",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "axial_spray",
+      "joint": "flat and horizontal fillet",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_iso14175": "M20",
+      "gas_flow_L_min": [
+        17,
+        21
+      ],
+      "thickness_mm": 6,
+      "leg_size_mm": 4.8,
+      "wire_diameter_mm": 1.1,
+      "wfs_in_per_min": 350,
+      "wfs_m_min": 8.9,
+      "current_A": 285,
+      "travel_in_per_min": 25,
+      "travel_m_min": 0.63,
+      "voltage_V": 24,
+      "arc_energy_J_per_mm_eta1": 651.4,
+      "note": null
+    },
+    {
+      "id": "lincoln-spray-fillet-04",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "axial_spray",
+      "joint": "flat and horizontal fillet",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_iso14175": "M20",
+      "gas_flow_L_min": [
+        17,
+        21
+      ],
+      "thickness_mm": 8,
+      "leg_size_mm": 6.4,
+      "wire_diameter_mm": 0.9,
+      "wfs_in_per_min": 500,
+      "wfs_m_min": 12.7,
+      "current_A": 230,
+      "travel_in_per_min": 14,
+      "travel_m_min": 0.35,
+      "voltage_V": 27,
+      "arc_energy_J_per_mm_eta1": 1064.6,
+      "note": null
+    },
+    {
+      "id": "lincoln-spray-fillet-05",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "axial_spray",
+      "joint": "flat and horizontal fillet",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_iso14175": "M20",
+      "gas_flow_L_min": [
+        17,
+        21
+      ],
+      "thickness_mm": 8,
+      "leg_size_mm": 6.4,
+      "wire_diameter_mm": 1.1,
+      "wfs_in_per_min": 375,
+      "wfs_m_min": 9.5,
+      "current_A": 300,
+      "travel_in_per_min": 18,
+      "travel_m_min": 0.45,
+      "voltage_V": 29,
+      "arc_energy_J_per_mm_eta1": 1160.0,
+      "note": null
+    },
+    {
+      "id": "lincoln-spray-fillet-06",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "axial_spray",
+      "joint": "flat and horizontal fillet",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_iso14175": "M20",
+      "gas_flow_L_min": [
+        17,
+        21
+      ],
+      "thickness_mm": 8,
+      "leg_size_mm": 6.4,
+      "wire_diameter_mm": 1.3,
+      "wfs_in_per_min": 320,
+      "wfs_m_min": 8.1,
+      "current_A": 320,
+      "travel_in_per_min": 18,
+      "travel_m_min": 0.45,
+      "voltage_V": 28,
+      "arc_energy_J_per_mm_eta1": 1194.7,
+      "note": null
+    },
+    {
+      "id": "lincoln-spray-fillet-07",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "axial_spray",
+      "joint": "flat and horizontal fillet",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_iso14175": "M20",
+      "gas_flow_L_min": [
+        17,
+        21
+      ],
+      "thickness_mm": 8,
+      "leg_size_mm": 6.4,
+      "wire_diameter_mm": 1.6,
+      "wfs_in_per_min": 235,
+      "wfs_m_min": 6.0,
+      "current_A": 350,
+      "travel_in_per_min": 19,
+      "travel_m_min": 0.48,
+      "voltage_V": 29,
+      "arc_energy_J_per_mm_eta1": 1268.8,
+      "note": null
+    },
+    {
+      "id": "lincoln-spray-fillet-08",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "axial_spray",
+      "joint": "flat and horizontal fillet",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_iso14175": "M20",
+      "gas_flow_L_min": [
+        17,
+        21
+      ],
+      "thickness_mm": 10,
+      "leg_size_mm": 7.9,
+      "wire_diameter_mm": 0.9,
+      "wfs_in_per_min": 600,
+      "wfs_m_min": 15.2,
+      "current_A": 275,
+      "travel_in_per_min": 10,
+      "travel_m_min": 0.25,
+      "voltage_V": 27,
+      "arc_energy_J_per_mm_eta1": 1782.0,
+      "note": "Flat position only."
+    },
+    {
+      "id": "lincoln-spray-fillet-09",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "axial_spray",
+      "joint": "flat and horizontal fillet",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_iso14175": "M20",
+      "gas_flow_L_min": [
+        17,
+        21
+      ],
+      "thickness_mm": 10,
+      "leg_size_mm": 7.9,
+      "wire_diameter_mm": 1.1,
+      "wfs_in_per_min": 475,
+      "wfs_m_min": 12.0,
+      "current_A": 335,
+      "travel_in_per_min": 13,
+      "travel_m_min": 0.33,
+      "voltage_V": 30,
+      "arc_energy_J_per_mm_eta1": 1827.3,
+      "note": null
+    },
+    {
+      "id": "lincoln-spray-fillet-10",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "axial_spray",
+      "joint": "flat and horizontal fillet",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_iso14175": "M20",
+      "gas_flow_L_min": [
+        17,
+        21
+      ],
+      "thickness_mm": 10,
+      "leg_size_mm": 7.9,
+      "wire_diameter_mm": 1.6,
+      "wfs_in_per_min": 235,
+      "wfs_m_min": 6.0,
+      "current_A": 350,
+      "travel_in_per_min": 12,
+      "travel_m_min": 0.3,
+      "voltage_V": 30,
+      "arc_energy_J_per_mm_eta1": 2100.0,
+      "note": null
+    },
+    {
+      "id": "lincoln-spray-fillet-11",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "axial_spray",
+      "joint": "flat and horizontal fillet",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_iso14175": "M20",
+      "gas_flow_L_min": [
+        17,
+        21
+      ],
+      "thickness_mm": 13,
+      "leg_size_mm": 9.5,
+      "wire_diameter_mm": 1.3,
+      "wfs_in_per_min": 485,
+      "wfs_m_min": 12.3,
+      "current_A": 430,
+      "travel_in_per_min": 13,
+      "travel_m_min": 0.33,
+      "voltage_V": 27,
+      "arc_energy_J_per_mm_eta1": 2110.9,
+      "note": null
+    },
+    {
+      "id": "lincoln-spray-fillet-12",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "axial_spray",
+      "joint": "flat and horizontal fillet",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_iso14175": "M20",
+      "gas_flow_L_min": [
+        17,
+        21
+      ],
+      "thickness_mm": 13,
+      "leg_size_mm": 9.5,
+      "wire_diameter_mm": 1.6,
+      "wfs_in_per_min": 235,
+      "wfs_m_min": 6.0,
+      "current_A": 350,
+      "travel_in_per_min": 9,
+      "travel_m_min": 0.23,
+      "voltage_V": 32,
+      "arc_energy_J_per_mm_eta1": 2921.7,
+      "note": null
+    }
+  ],
+  "spray_butts": [
+    {
+      "id": "lincoln-spray-butt-01",
+      "material": "carbon and low alloy steel",
+      "mode": "axial_spray",
+      "joint": "flat butt, 60 degree groove",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_flow_L_min": [
+        19,
+        21
+      ],
+      "wire_diameter_mm": 0.9,
+      "wfs_in_per_min": [
+        500,
+        600
+      ],
+      "wfs_m_min": [
+        12.7,
+        15.2
+      ],
+      "current_A": [
+        230,
+        275
+      ],
+      "travel_in_per_min": [
+        10,
+        15
+      ],
+      "travel_m_min": [
+        0.25,
+        0.38
+      ],
+      "voltage_V": [
+        29,
+        30
+      ],
+      "deposition_lb_per_h": [
+        8.0,
+        9.6
+      ],
+      "note": "Thickness is not a single column in this table; groove preparation is shown for 1/2 in and heavier plate."
+    },
+    {
+      "id": "lincoln-spray-butt-02",
+      "material": "carbon and low alloy steel",
+      "mode": "axial_spray",
+      "joint": "flat butt, 60 degree groove",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_flow_L_min": [
+        19,
+        21
+      ],
+      "wire_diameter_mm": 1.1,
+      "wfs_in_per_min": [
+        375,
+        500
+      ],
+      "wfs_m_min": [
+        9.5,
+        12.7
+      ],
+      "current_A": [
+        300,
+        340
+      ],
+      "travel_in_per_min": [
+        12,
+        18
+      ],
+      "travel_m_min": [
+        0.3,
+        0.45
+      ],
+      "voltage_V": [
+        29,
+        30
+      ],
+      "deposition_lb_per_h": [
+        9.9,
+        13.2
+      ],
+      "note": "Thickness is not a single column in this table; groove preparation is shown for 1/2 in and heavier plate."
+    },
+    {
+      "id": "lincoln-spray-butt-03",
+      "material": "carbon and low alloy steel",
+      "mode": "axial_spray",
+      "joint": "flat butt, 60 degree groove",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_flow_L_min": [
+        19,
+        21
+      ],
+      "wire_diameter_mm": 1.3,
+      "wfs_in_per_min": [
+        300,
+        485
+      ],
+      "wfs_m_min": [
+        7.6,
+        12.3
+      ],
+      "current_A": [
+        300,
+        430
+      ],
+      "travel_in_per_min": [
+        14,
+        24
+      ],
+      "travel_m_min": [
+        0.35,
+        0.6
+      ],
+      "voltage_V": [
+        30,
+        32
+      ],
+      "deposition_lb_per_h": [
+        10.6,
+        17.1
+      ],
+      "note": "Thickness is not a single column in this table; groove preparation is shown for 1/2 in and heavier plate."
+    },
+    {
+      "id": "lincoln-spray-butt-04",
+      "material": "carbon and low alloy steel",
+      "mode": "axial_spray",
+      "joint": "flat butt, 60 degree groove",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_flow_L_min": [
+        19,
+        21
+      ],
+      "wire_diameter_mm": 1.6,
+      "wfs_in_per_min": [
+        210,
+        290
+      ],
+      "wfs_m_min": [
+        5.3,
+        7.4
+      ],
+      "current_A": [
+        325,
+        430
+      ],
+      "travel_in_per_min": [
+        14,
+        23
+      ],
+      "travel_m_min": [
+        0.35,
+        0.58
+      ],
+      "voltage_V": [
+        25,
+        28
+      ],
+      "deposition_lb_per_h": [
+        10.7,
+        14.8
+      ],
+      "note": "Thickness is not a single column in this table; groove preparation is shown for 1/2 in and heavier plate."
+    }
+  ],
+  "pulsed_fillets": [
+    {
+      "id": "lincoln-pulse-fillet-01",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "pulsed_spray",
+      "joint": "flat or horizontal fillet",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas_flow_L_min": [
+        17,
+        19
+      ],
+      "wire_diameter_mm": 1.1,
+      "thickness_mm": 6,
+      "leg_size_mm": 4.8,
+      "wfs_m_min": 7.6,
+      "travel_m_min": [
+        0.33,
+        0.36
+      ],
+      "voltage_V_by_gas": {
+        "95% Ar / 5% CO2": [
+          23,
+          24
+        ],
+        "90% Ar / 10% CO2": [
+          24.5,
+          25.5
+        ],
+        "75-80% Ar / 25-20% CO2": [
+          28,
+          29
+        ]
+      },
+      "deposition_lb_per_h": 8.1,
+      "note": "95% and 90% argon blends are printed for descaled plate only. Peak, background and frequency are not in this table."
+    },
+    {
+      "id": "lincoln-pulse-fillet-02",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "pulsed_spray",
+      "joint": "flat or horizontal fillet",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas_flow_L_min": [
+        17,
+        19
+      ],
+      "wire_diameter_mm": 1.1,
+      "thickness_mm": 8,
+      "leg_size_mm": 6.4,
+      "wfs_m_min": 8.3,
+      "travel_m_min": [
+        0.35,
+        0.38
+      ],
+      "voltage_V_by_gas": {
+        "95% Ar / 5% CO2": [
+          24,
+          25
+        ],
+        "90% Ar / 10% CO2": [
+          25.5,
+          26.5
+        ],
+        "75-80% Ar / 25-20% CO2": [
+          28.5,
+          30
+        ]
+      },
+      "deposition_lb_per_h": 8.8,
+      "note": "95% and 90% argon blends are printed for descaled plate only. Peak, background and frequency are not in this table."
+    },
+    {
+      "id": "lincoln-pulse-fillet-03",
+      "material": "carbon and low alloy steel",
+      "process_iso4063": "135",
+      "mode": "pulsed_spray",
+      "joint": "flat or horizontal fillet",
+      "position_note": "push angle",
+      "polarity": "DCEP",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas_flow_L_min": [
+        17,
+        19
+      ],
+      "wire_diameter_mm": 1.1,
+      "thickness_mm": 10,
+      "leg_size_mm": 7.9,
+      "wfs_m_min": 9.5,
+      "travel_m_min": [
+        0.25,
+        0.28
+      ],
+      "voltage_V_by_gas": {
+        "95% Ar / 5% CO2": [
+          27,
+          28
+        ],
+        "90% Ar / 10% CO2": [
+          28,
+          29
+        ],
+        "75-80% Ar / 25-20% CO2": [
+          30,
+          31
+        ]
+      },
+      "deposition_lb_per_h": 10.1,
+      "note": "95% and 90% argon blends are printed for descaled plate only. Peak, background and frequency are not in this table."
+    }
+  ],
+  "pulsed_vertical": [
+    {
+      "id": "lincoln-pulse-vert-01",
+      "material": "carbon and low alloy steel",
+      "mode": "pulsed_spray",
+      "equipment": "Power Wave 455",
+      "joint": "vertical-up fillet, first pass",
+      "position_note": "push angle",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_flow_L_min": [
+        17,
+        19
+      ],
+      "trim": 1.0,
+      "wire_diameter_mm": 1.1,
+      "thickness_mm": 10,
+      "leg_size_mm": 7.9,
+      "wfs_m_min": 3.2,
+      "deposition_lb_per_h": 3.4,
+      "current_A": null,
+      "voltage_V": null,
+      "note": "Trim below 1.0 shortens the arc. Current and voltage are not printed."
+    },
+    {
+      "id": "lincoln-pulse-vert-02",
+      "material": "carbon and low alloy steel",
+      "mode": "pulsed_spray",
+      "equipment": "Power Wave 455",
+      "joint": "vertical-up fillet, second pass and up",
+      "position_note": "push angle",
+      "ctwd_mm": [
+        16,
+        19
+      ],
+      "gas": "90% Ar / 10% CO2",
+      "gas_flow_L_min": [
+        17,
+        19
+      ],
+      "trim": 1.0,
+      "wire_diameter_mm": 1.1,
+      "thickness_mm": "13 and thicker",
+      "wfs_m_min": [
+        3.3,
+        3.7
+      ],
+      "deposition_lb_per_h": [
+        3.5,
+        3.9
+      ],
+      "current_A": null,
+      "voltage_V": null
+    }
+  ],
+  "spray_transition_A": [
+    {
+      "id": "lincoln-spray-transition-01",
+      "filler": "carbon and low alloy solid",
+      "wire_diameter_mm": 0.8,
+      "gas": "90% Ar / 10% CO2",
+      "transition_current_A": [
+        155,
+        165
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-02",
+      "filler": "carbon and low alloy solid",
+      "wire_diameter_mm": 0.9,
+      "gas": "90% Ar / 10% CO2",
+      "transition_current_A": [
+        175,
+        185
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-03",
+      "filler": "carbon and low alloy solid",
+      "wire_diameter_mm": 1.2,
+      "gas": "90% Ar / 10% CO2",
+      "transition_current_A": [
+        215,
+        225
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-04",
+      "filler": "carbon and low alloy solid",
+      "wire_diameter_mm": 1.3,
+      "gas": "90% Ar / 10% CO2",
+      "transition_current_A": [
+        265,
+        275
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-05",
+      "filler": "carbon and low alloy solid",
+      "wire_diameter_mm": 1.6,
+      "gas": "90% Ar / 10% CO2",
+      "transition_current_A": [
+        280,
+        290
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-06",
+      "filler": "carbon and low alloy solid",
+      "wire_diameter_mm": 0.9,
+      "gas": "98% Ar / 2% O2",
+      "transition_current_A": [
+        130,
+        140
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-07",
+      "filler": "carbon and low alloy solid",
+      "wire_diameter_mm": 1.2,
+      "gas": "98% Ar / 2% O2",
+      "transition_current_A": [
+        205,
+        215
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-08",
+      "filler": "carbon and low alloy solid",
+      "wire_diameter_mm": 1.3,
+      "gas": "98% Ar / 2% O2",
+      "transition_current_A": [
+        240,
+        250
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-09",
+      "filler": "carbon and low alloy solid",
+      "wire_diameter_mm": 1.6,
+      "gas": "98% Ar / 2% O2",
+      "transition_current_A": [
+        265,
+        275
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-10",
+      "filler": "carbon and low alloy composite",
+      "wire_diameter_mm": 1.0,
+      "gas": "90% Ar / 10% CO2",
+      "transition_current_A": [
+        140,
+        150
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-11",
+      "filler": "carbon and low alloy composite",
+      "wire_diameter_mm": 1.2,
+      "gas": "90% Ar / 10% CO2",
+      "transition_current_A": [
+        160,
+        170
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-12",
+      "filler": "carbon and low alloy composite",
+      "wire_diameter_mm": 1.3,
+      "gas": "90% Ar / 10% CO2",
+      "transition_current_A": [
+        170,
+        180
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-13",
+      "filler": "carbon and low alloy composite",
+      "wire_diameter_mm": 1.6,
+      "gas": "90% Ar / 10% CO2",
+      "transition_current_A": [
+        220,
+        230
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-14",
+      "filler": "stainless solid",
+      "wire_diameter_mm": 0.8,
+      "gas": "98% Ar / 2% O2",
+      "transition_current_A": [
+        120,
+        130
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-15",
+      "filler": "stainless solid",
+      "wire_diameter_mm": 0.9,
+      "gas": "98% Ar / 2% O2",
+      "transition_current_A": [
+        140,
+        150
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-16",
+      "filler": "stainless solid",
+      "wire_diameter_mm": 1.2,
+      "gas": "98% Ar / 2% O2",
+      "transition_current_A": [
+        185,
+        195
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-17",
+      "filler": "stainless solid",
+      "wire_diameter_mm": 1.6,
+      "gas": "98% Ar / 2% O2",
+      "transition_current_A": [
+        250,
+        260
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-18",
+      "filler": "stainless solid",
+      "wire_diameter_mm": 0.8,
+      "gas": "98% Ar / 2% CO2",
+      "transition_current_A": [
+        130,
+        140
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-19",
+      "filler": "stainless solid",
+      "wire_diameter_mm": 0.9,
+      "gas": "98% Ar / 2% CO2",
+      "transition_current_A": [
+        200,
+        210
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-20",
+      "filler": "stainless solid",
+      "wire_diameter_mm": 1.2,
+      "gas": "98% Ar / 2% CO2",
+      "transition_current_A": [
+        145,
+        155
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    },
+    {
+      "id": "lincoln-spray-transition-21",
+      "filler": "stainless solid",
+      "wire_diameter_mm": 1.6,
+      "gas": "98% Ar / 2% CO2",
+      "transition_current_A": [
+        255,
+        265
+      ],
+      "meaning": "Approximate current where transfer changes to axial spray. Pulsed peak current is set above this threshold."
+    }
+  ]
+}

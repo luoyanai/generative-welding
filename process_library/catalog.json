@@ -1,0 +1,64 @@
+{
+  "retrieved": "2026-11-04",
+  "disclaimer": "Manufacturer starting guidelines and a public technical summary. None of these records is a qualified WPS or a weld-quality claim for the training field.",
+  "sources_used": [
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS"
+    },
+    {
+      "publisher": "Fronius",
+      "document": "Training documentation MIG/MAG welding",
+      "url": "https://www.fronius.com/~/downloads/Perfect%20Welding/Training%20Documents/PW_TD_MIG_MAG_EN.pdf",
+      "retrieved": "2026-11-04",
+      "use": "training document; not a qualified WPS"
+    },
+    {
+      "publisher": "TWI",
+      "document": "Job Knowledge: MIG welding",
+      "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/mig-welding-004",
+      "retrieved": "2026-11-04",
+      "use": "public technical summary; not a qualified WPS"
+    }
+  ],
+  "sources_not_retrieved": [
+    {
+      "url": "https://www.millerwelds.com/-/media/miller-electric/files/pdf/resources/mig_handbook.pdf",
+      "result": "404"
+    },
+    {
+      "url": "https://www.esab.com/us/nam/en/education/blog/what-is-mig-welding.cfm",
+      "result": "403"
+    },
+    {
+      "url": "https://sites.ualberta.ca/~ccwj/videos/pages/Intro%20High%20Speed/01_Fundamental%20GMAW%20Metal%20Transfer%20Modes/GMAW_Steel_85Ar-15CO2_Short-Circuit_001/",
+      "result": "404"
+    }
+  ],
+  "files": [
+    "01_过渡模式与工艺编号/records.json",
+    "02_碳钢短路过渡/records.json",
+    "03_碳钢喷射与脉冲/records.json",
+    "04_受控短路_STT/records.json",
+    "05_高速工艺包_RapidArc/records.json",
+    "06_不锈钢/records.json",
+    "07_铝合金/records.json",
+    "08_保护气体与焊丝/records.json",
+    "09_几何_熔敷_热输入/records.json",
+    "10_电源工艺包/records.json",
+    "11_可直接用于仿真的工艺卡/candidates.json",
+    "12_与现有训练场工艺卡对照/fit.json"
+  ],
+  "record_counts": {
+    "02_碳钢短路过渡/records.json": 30,
+    "03_碳钢喷射与脉冲/records.json": 40,
+    "04_受控短路_STT/records.json": 50,
+    "05_高速工艺包_RapidArc/records.json": 90,
+    "06_不锈钢/records.json": 45,
+    "07_铝合金/records.json": 16
+  }
+}

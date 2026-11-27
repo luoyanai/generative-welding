@@ -1,0 +1,1462 @@
+{
+  "mode": "deterministic reference replay, no training or dynamics claims",
+  "tool": "resolved URDF welding_tcp: CAD nozzle + 15 mm wire, flange adapter +4 mm Z",
+  "limitations": [
+    "CAD TCP requires physical calibration",
+    "GMAW process cards are simulation references, not qualified WPS",
+    "existing torch angles are preserved; 10-degree travel tilt is not applied to every fillet",
+    "discrete collision samples do not prove continuous clearance",
+    "collision checks cover original robot/workpiece/table, not new decorative factory assets"
+  ],
+  "parts": 40,
+  "checked_states": 15980,
+  "joint_limit_violations": 0,
+  "velocity_limit_violations": 0,
+  "rejected_arc_states": 0,
+  "max_position_error_mm": 0.028046220278417786,
+  "max_orientation_error_deg": 0.0013539816418284422,
+  "collisions_checked": false,
+  "colliding_states": null,
+  "results": [
+    {
+      "part": "butt_coupon_00",
+      "trajectory": "parts/butt_coupon_00/trajectory.npz",
+      "duration_s": 27.8,
+      "weld_duration_s": 22.8,
+      "sampled_states": 408,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.010330866243205741,
+        0.026280570725161267,
+        0.1374419109365134,
+        0.11116139612841935,
+        0.004606971201247186,
+        0.010103675288649177
+      ],
+      "max_position_error_mm": 0.006645635822671263,
+      "max_orientation_error_deg": 4.5032007499022005e-05,
+      "weld_gap_mm": [
+        5.999999999997045,
+        6.000909691902088
+      ],
+      "arc_axis_alignment_max_deg": 0.018273628889547675,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        8.323125183207898,
+        8.343569758623643
+      ],
+      "surface_travel_speed_mm_s": 8.333333333333334,
+      "process_card_speed_mm_s": 8.333333333333334,
+      "reference_work_angle_deg": 90,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "butt_coupon_01",
+      "trajectory": "parts/butt_coupon_01/trajectory.npz",
+      "duration_s": 36.6,
+      "weld_duration_s": 31.6,
+      "sampled_states": 444,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.00978550785883798,
+        0.03504546549763114,
+        0.15418463994038337,
+        0.1191392271568914,
+        0.004258124327795675,
+        0.009683946771379627
+      ],
+      "max_position_error_mm": 0.007846899030945206,
+      "max_orientation_error_deg": 5.1155221494304046e-05,
+      "weld_gap_mm": [
+        5.999999999994542,
+        6.00103648210368
+      ],
+      "arc_axis_alignment_max_deg": 0.02085142078945597,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        7.487580775736984,
+        7.512452755282141
+      ],
+      "surface_travel_speed_mm_s": 7.500000000000001,
+      "process_card_speed_mm_s": 7.500000000000001,
+      "reference_work_angle_deg": 90,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "butt_coupon_02",
+      "trajectory": "parts/butt_coupon_02/trajectory.npz",
+      "duration_s": 34.52,
+      "weld_duration_s": 29.520000000000003,
+      "sampled_states": 452,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.010978524766850477,
+        0.03645777286014121,
+        0.15700249844115677,
+        0.12054477770832496,
+        0.004753165572921257,
+        0.010890116688632061
+      ],
+      "max_position_error_mm": 0.008070952557319275,
+      "max_orientation_error_deg": 5.1820614174288665e-05,
+      "weld_gap_mm": [
+        5.999999999993954,
+        6.001045336961359
+      ],
+      "arc_axis_alignment_max_deg": 0.02116914914476347,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        8.318846231121132,
+        8.347859187356436
+      ],
+      "surface_travel_speed_mm_s": 8.333333333333334,
+      "process_card_speed_mm_s": 8.333333333333334,
+      "reference_work_angle_deg": 90,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "butt_coupon_03",
+      "trajectory": "parts/butt_coupon_03/trajectory.npz",
+      "duration_s": 36.6,
+      "weld_duration_s": 31.6,
+      "sampled_states": 444,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.00978550785883798,
+        0.03504546549763114,
+        0.15418463994038337,
+        0.1191392271568914,
+        0.004258124327795675,
+        0.009683946771379627
+      ],
+      "max_position_error_mm": 0.007846899030945206,
+      "max_orientation_error_deg": 5.1155221494304046e-05,
+      "weld_gap_mm": [
+        5.999999999994542,
+        6.00103648210368
+      ],
+      "arc_axis_alignment_max_deg": 0.02085142078945597,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        7.487580775736984,
+        7.512452755282141
+      ],
+      "surface_travel_speed_mm_s": 7.500000000000001,
+      "process_card_speed_mm_s": 7.500000000000001,
+      "reference_work_angle_deg": 90,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "lap_joint_00",
+      "trajectory": "parts/lap_joint_00/trajectory.npz",
+      "duration_s": 29.84,
+      "weld_duration_s": 24.84,
+      "sampled_states": 420,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.0072579987304110605,
+        0.04037630647703697,
+        0.08393870291436063,
+        0.10232501765452798,
+        0.004629745926115035,
+        0.006717242753582499
+      ],
+      "max_position_error_mm": 0.004735867903152803,
+      "max_orientation_error_deg": 3.224055489693288e-05,
+      "weld_gap_mm": [
+        5.99999999999936,
+        6.000741949078797
+      ],
+      "arc_axis_alignment_max_deg": 0.016361584492254583,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        8.320542252742339,
+        8.34613149424478
+      ],
+      "surface_travel_speed_mm_s": 8.333333333333334,
+      "process_card_speed_mm_s": 8.333333333333334,
+      "reference_work_angle_deg": 65,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "lap_joint_01",
+      "trajectory": "parts/lap_joint_01/trajectory.npz",
+      "duration_s": 42.06666666666667,
+      "weld_duration_s": 37.06666666666667,
+      "sampled_states": 478,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.0076142152165629496,
+        0.04194663981542238,
+        0.08978869375992451,
+        0.10538050000291214,
+        0.00470909905291202,
+        0.007336808441229023
+      ],
+      "max_position_error_mm": 0.004964861869237168,
+      "max_orientation_error_deg": 4.482108358771678e-05,
+      "weld_gap_mm": [
+        5.999999999998811,
+        6.000760587067138
+      ],
+      "arc_axis_alignment_max_deg": 0.018785487409662155,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        7.484225130348914,
+        7.515781681075698
+      ],
+      "surface_travel_speed_mm_s": 7.5,
+      "process_card_speed_mm_s": 7.500000000000001,
+      "reference_work_angle_deg": 65,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "lap_joint_02",
+      "trajectory": "parts/lap_joint_02/trajectory.npz",
+      "duration_s": 48.578947368421055,
+      "weld_duration_s": 43.578947368421055,
+      "sampled_states": 476,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.006384318602855889,
+        0.04157821411996624,
+        0.08990054775664538,
+        0.10526721436137347,
+        0.003958591687208054,
+        0.006132130886942897
+      ],
+      "max_position_error_mm": 0.004959862152564838,
+      "max_orientation_error_deg": 4.419876578152975e-05,
+      "weld_gap_mm": [
+        5.999999999999022,
+        6.00077126571539
+      ],
+      "arc_axis_alignment_max_deg": 0.018729626712721992,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        6.32013218809274,
+        6.346540305023618
+      ],
+      "surface_travel_speed_mm_s": 6.333333333333333,
+      "process_card_speed_mm_s": 6.333333333333333,
+      "reference_work_angle_deg": 65,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "lap_joint_03",
+      "trajectory": "parts/lap_joint_03/trajectory.npz",
+      "duration_s": 42.454545454545446,
+      "weld_duration_s": 37.454545454545446,
+      "sampled_states": 420,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.0048254664247162505,
+        0.03949304391631006,
+        0.08495550187961294,
+        0.10188326410607776,
+        0.0030675638838899956,
+        0.004486840094011126
+      ],
+      "max_position_error_mm": 0.004709450168583455,
+      "max_orientation_error_deg": 3.257792601184361e-05,
+      "weld_gap_mm": [
+        5.999999999999176,
+        6.0007334879067225
+      ],
+      "arc_axis_alignment_max_deg": 0.01632391244782298,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        5.491594768257863,
+        5.508410178361524
+      ],
+      "surface_travel_speed_mm_s": 5.500000000000001,
+      "process_card_speed_mm_s": 5.500000000000001,
+      "reference_work_angle_deg": 65,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "tee_joint_00",
+      "trajectory": "parts/tee_joint_00/trajectory.npz",
+      "duration_s": 22.865599999999997,
+      "weld_duration_s": 17.865599999999997,
+      "sampled_states": 374,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.002809853561771267,
+        0.05721900111489673,
+        0.07100079672284876,
+        0.109612642151589,
+        0.0022014101921989156,
+        0.0021702843418814413
+      ],
+      "max_position_error_mm": 0.005095520044251862,
+      "max_orientation_error_deg": 4.9783130603797145e-06,
+      "weld_gap_mm": [
+        5.999999999999674,
+        6.000841883887144
+      ],
+      "arc_axis_alignment_max_deg": 0.015386753609438534,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        8.322985772585286,
+        8.34368048502921
+      ],
+      "surface_travel_speed_mm_s": 8.333333333333334,
+      "process_card_speed_mm_s": 8.333333333333334,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "tee_joint_01",
+      "trajectory": "parts/tee_joint_01/trajectory.npz",
+      "duration_s": 24.96533333333333,
+      "weld_duration_s": 19.96533333333333,
+      "sampled_states": 374,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.002695538399200348,
+        0.056902840778319176,
+        0.07105247656460367,
+        0.10935567824266895,
+        0.002104154407993064,
+        0.0021060582685784647
+      ],
+      "max_position_error_mm": 0.005080253763716567,
+      "max_orientation_error_deg": 5.915117333884395e-06,
+      "weld_gap_mm": [
+        5.999999999999563,
+        6.000808953840906
+      ],
+      "arc_axis_alignment_max_deg": 0.015626246921038207,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        7.490588594186622,
+        7.5094110384949735
+      ],
+      "surface_travel_speed_mm_s": 7.500000000000001,
+      "process_card_speed_mm_s": 7.500000000000001,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "tee_joint_02",
+      "trajectory": "parts/tee_joint_02/trajectory.npz",
+      "duration_s": 31.087368421052634,
+      "weld_duration_s": 26.087368421052634,
+      "sampled_states": 388,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.0025720550337691526,
+        0.057271390985907035,
+        0.07145803062811318,
+        0.11019524036251654,
+        0.0019938628230592565,
+        0.002052829934330882
+      ],
+      "max_position_error_mm": 0.005140479076487814,
+      "max_orientation_error_deg": 7.244509618354405e-06,
+      "weld_gap_mm": [
+        5.999999999999666,
+        6.0007260469421295
+      ],
+      "arc_axis_alignment_max_deg": 0.015458654051942836,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        6.324999701580951,
+        6.341666095497136
+      ],
+      "surface_travel_speed_mm_s": 6.333333333333333,
+      "process_card_speed_mm_s": 6.333333333333333,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "tee_joint_03",
+      "trajectory": "parts/tee_joint_03/trajectory.npz",
+      "duration_s": 40.35636363636363,
+      "weld_duration_s": 35.35636363636363,
+      "sampled_states": 410,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.010678352721344476,
+        0.029380533714546964,
+        0.13056903639776074,
+        0.10118850266887192,
+        1.31232802402792e-10,
+        0.01067835272134543
+      ],
+      "max_position_error_mm": 0.0054744298640950345,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.998897859379376,
+        6.000000000000466
+      ],
+      "arc_axis_alignment_max_deg": 0.01137995586740554,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        5.497769992732586,
+        5.502539834946377
+      ],
+      "surface_travel_speed_mm_s": 5.500000000000001,
+      "process_card_speed_mm_s": 5.500000000000001,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "corner_bracket_00",
+      "trajectory": "parts/corner_bracket_00/trajectory.npz",
+      "duration_s": 24.723200000000002,
+      "weld_duration_s": 19.723200000000002,
+      "sampled_states": 386,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.017122760707478427,
+        0.027517515107047252,
+        0.12579824069931078,
+        0.09828072559229462,
+        2.55351295663786e-13,
+        0.017122760707478427
+      ],
+      "max_position_error_mm": 0.005116867219373195,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.998827638255064,
+        6.000000000000619
+      ],
+      "arc_axis_alignment_max_deg": 0.011874248411443222,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        8.329916803276324,
+        8.336989092012082
+      ],
+      "surface_travel_speed_mm_s": 8.333333333333334,
+      "process_card_speed_mm_s": 8.333333333333334,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "corner_bracket_01",
+      "trajectory": "parts/corner_bracket_01/trajectory.npz",
+      "duration_s": 27.717333333333332,
+      "weld_duration_s": 22.717333333333332,
+      "sampled_states": 392,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.015607180413883906,
+        0.027714343860381074,
+        0.12567968526635998,
+        0.09796534140586344,
+        6.616929226765933e-13,
+        0.015607180413881941
+      ],
+      "max_position_error_mm": 0.00508302414803103,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.998836424279328,
+        6.00000000000017
+      ],
+      "arc_axis_alignment_max_deg": 0.011842241890665546,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        7.4971080527129095,
+        7.503462840144924
+      ],
+      "surface_travel_speed_mm_s": 7.500000000000001,
+      "process_card_speed_mm_s": 7.500000000000001,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "corner_bracket_02",
+      "trajectory": "parts/corner_bracket_02/trajectory.npz",
+      "duration_s": 28.77894736842105,
+      "weld_duration_s": 23.77894736842105,
+      "sampled_states": 376,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.013021472266409222,
+        0.02804704881254949,
+        0.12642255430827865,
+        0.09837550549573804,
+        1.509903313490213e-13,
+        0.013021472266408119
+      ],
+      "max_position_error_mm": 0.005133299943395861,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.998841109669408,
+        6.000000000000276
+      ],
+      "arc_axis_alignment_max_deg": 0.011630989832563662,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        6.3309031618111815,
+        6.335865692251629
+      ],
+      "surface_travel_speed_mm_s": 6.333333333333333,
+      "process_card_speed_mm_s": 6.333333333333333,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "corner_bracket_03",
+      "trajectory": "parts/corner_bracket_03/trajectory.npz",
+      "duration_s": 43.17090909090909,
+      "weld_duration_s": 38.17090909090909,
+      "sampled_states": 422,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.011358271682356539,
+        0.028385462047919585,
+        0.1271215348928112,
+        0.09873607284498265,
+        1.4210854715202004e-13,
+        0.011358271682356062
+      ],
+      "max_position_error_mm": 0.0051782768406475705,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.998829170831003,
+        6.000000000000263
+      ],
+      "arc_axis_alignment_max_deg": 0.012276041332529063,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        5.497360728443796,
+        5.503088236422242
+      ],
+      "surface_travel_speed_mm_s": 5.500000000000001,
+      "process_card_speed_mm_s": 5.500000000000001,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "u_channel_00",
+      "trajectory": "parts/u_channel_00/trajectory.npz",
+      "duration_s": 31.121599999999997,
+      "weld_duration_s": 26.121599999999997,
+      "sampled_states": 430,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.0178193425463501,
+        0.02738098065171446,
+        0.12468022470180973,
+        0.097299244050022,
+        1.7541523789077473e-13,
+        0.01781934254635229
+      ],
+      "max_position_error_mm": 0.005004117843822807,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.998816882886248,
+        6.000000000000159
+      ],
+      "arc_axis_alignment_max_deg": 0.012517753327715502,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        8.329287635803905,
+        8.338458980744164
+      ],
+      "surface_travel_speed_mm_s": 8.333333333333334,
+      "process_card_speed_mm_s": 8.333333333333334,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "u_channel_01",
+      "trajectory": "parts/u_channel_01/trajectory.npz",
+      "duration_s": 37.00533333333333,
+      "weld_duration_s": 32.00533333333333,
+      "sampled_states": 448,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.015468965520801393,
+        0.027909640379499834,
+        0.12674669987647658,
+        0.09883705949444099,
+        5.3654858334084565e-11,
+        0.015468965520801393
+      ],
+      "max_position_error_mm": 0.005184600727194042,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.9988609829938095,
+        6.000000000000317
+      ],
+      "arc_axis_alignment_max_deg": 0.012246417661704655,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        7.496023971570849,
+        7.504701147428764
+      ],
+      "surface_travel_speed_mm_s": 7.500000000000001,
+      "process_card_speed_mm_s": 7.500000000000001,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "u_channel_02",
+      "trajectory": "parts/u_channel_02/trajectory.npz",
+      "duration_s": 38.96315789473684,
+      "weld_duration_s": 33.96315789473684,
+      "sampled_states": 428,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.013298292545833128,
+        0.027990358340803656,
+        0.1260683498482984,
+        0.09807799150749918,
+        1.4654943925052066e-13,
+        0.013298292545833128
+      ],
+      "max_position_error_mm": 0.005098758813414121,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.998837803527217,
+        6.000000000000201
+      ],
+      "arc_axis_alignment_max_deg": 0.01225175453744526,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        6.330204951293136,
+        6.337049641374641
+      ],
+      "surface_travel_speed_mm_s": 6.333333333333334,
+      "process_card_speed_mm_s": 6.333333333333333,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "u_channel_03",
+      "trajectory": "parts/u_channel_03/trajectory.npz",
+      "duration_s": 38.63636363636363,
+      "weld_duration_s": 33.63636363636363,
+      "sampled_states": 404,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.011023375715867739,
+        0.028695465765455896,
+        0.12840250630489214,
+        0.09970704053752666,
+        1.7399415241925453e-11,
+        0.011023375715867256
+      ],
+      "max_position_error_mm": 0.005293612523109115,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.9988852535857475,
+        6.000000000000373
+      ],
+      "arc_axis_alignment_max_deg": 0.011444978094828445,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        5.497740746007106,
+        5.5025501458286215
+      ],
+      "surface_travel_speed_mm_s": 5.500000000000001,
+      "process_card_speed_mm_s": 5.500000000000001,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "cross_stiffener_00",
+      "trajectory": "parts/cross_stiffener_00/trajectory.npz",
+      "duration_s": 34.0112,
+      "weld_duration_s": 29.011200000000002,
+      "sampled_states": 448,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.015911662885969766,
+        0.029216720515057304,
+        0.13126981919119984,
+        0.1020530986717949,
+        1.251110326450089e-10,
+        0.015911662885968313
+      ],
+      "max_position_error_mm": 0.0055739699274173,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.998927110508548,
+        6.000000000001158
+      ],
+      "arc_axis_alignment_max_deg": 0.011498382528619233,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        8.329524631631717,
+        8.337890778178611
+      ],
+      "surface_travel_speed_mm_s": 8.333333333333334,
+      "process_card_speed_mm_s": 8.333333333333334,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "cross_stiffener_01",
+      "trajectory": "parts/cross_stiffener_01/trajectory.npz",
+      "duration_s": 27.488,
+      "weld_duration_s": 22.488,
+      "sampled_states": 390,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.003143798605395626,
+        0.057748062353291316,
+        0.0712791395023471,
+        0.11046410174270921,
+        0.002432017889769301,
+        0.0025248342349022093
+      ],
+      "max_position_error_mm": 0.00515417490921174,
+      "max_orientation_error_deg": 7.917571076845593e-06,
+      "weld_gap_mm": [
+        5.999999999999584,
+        6.000710307663884
+      ],
+      "arc_axis_alignment_max_deg": 0.015656459341594427,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        7.489915193513774,
+        7.510083432768401
+      ],
+      "surface_travel_speed_mm_s": 7.500000000000001,
+      "process_card_speed_mm_s": 7.500000000000001,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "cross_stiffener_02",
+      "trajectory": "parts/cross_stiffener_02/trajectory.npz",
+      "duration_s": 34.48210526315789,
+      "weld_duration_s": 29.482105263157894,
+      "sampled_states": 404,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.002628403590937247,
+        0.058312186892739634,
+        0.07226806080618653,
+        0.11218003614969647,
+        0.0020383178016416953,
+        0.00209540451577266
+      ],
+      "max_position_error_mm": 0.005281791565972978,
+      "max_orientation_error_deg": 7.73124918760008e-06,
+      "weld_gap_mm": [
+        5.999999999999565,
+        6.000773306482294
+      ],
+      "arc_axis_alignment_max_deg": 0.016073424932420283,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        6.324259289121525,
+        6.342405745138885
+      ],
+      "surface_travel_speed_mm_s": 6.333333333333333,
+      "process_card_speed_mm_s": 6.333333333333333,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "cross_stiffener_03",
+      "trajectory": "parts/cross_stiffener_03/trajectory.npz",
+      "duration_s": 41.45090909090909,
+      "weld_duration_s": 36.45090909090909,
+      "sampled_states": 416,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.01061761963562211,
+        0.02956233527560137,
+        0.13108004346615854,
+        0.10151770819162742,
+        4.0500935938326633e-14,
+        0.01061761963562211
+      ],
+      "max_position_error_mm": 0.005515399433641313,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.998921768171306,
+        6.000000000001415
+      ],
+      "arc_axis_alignment_max_deg": 0.011181660359498923,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        5.497872919842969,
+        5.50256621507985
+      ],
+      "surface_travel_speed_mm_s": 5.500000000000001,
+      "process_card_speed_mm_s": 5.500000000000001,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "stiffened_panel_00",
+      "trajectory": "parts/stiffened_panel_00/trajectory.npz",
+      "duration_s": 28.232,
+      "weld_duration_s": 23.232,
+      "sampled_states": 410,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.0038505121500157628,
+        0.05927907347115034,
+        0.07173793607017087,
+        0.11252127200273283,
+        0.0029623892008834385,
+        0.003142820593115437
+      ],
+      "max_position_error_mm": 0.005292823166510026,
+      "max_orientation_error_deg": 9.88314448090898e-06,
+      "weld_gap_mm": [
+        5.999999999999596,
+        6.000674070618481
+      ],
+      "arc_axis_alignment_max_deg": 0.015976467209764478,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        8.321025722869965,
+        8.34563804340873
+      ],
+      "surface_travel_speed_mm_s": 8.333333333333334,
+      "process_card_speed_mm_s": 8.333333333333334,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "stiffened_panel_01",
+      "trajectory": "parts/stiffened_panel_01/trajectory.npz",
+      "duration_s": 31.386666666666667,
+      "weld_duration_s": 26.386666666666667,
+      "sampled_states": 414,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.003326041007777219,
+        0.059171117781573676,
+        0.07229917720056767,
+        0.11307092573738227,
+        0.0025690047148887916,
+        0.002683546810334765
+      ],
+      "max_position_error_mm": 0.0053390811945926275,
+      "max_orientation_error_deg": 8.79013768592829e-06,
+      "weld_gap_mm": [
+        5.999999999999564,
+        6.000725890581095
+      ],
+      "arc_axis_alignment_max_deg": 0.015994074399529955,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        7.488845758672202,
+        7.511151671051811
+      ],
+      "surface_travel_speed_mm_s": 7.500000000000001,
+      "process_card_speed_mm_s": 7.500000000000001,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "stiffened_panel_02",
+      "trajectory": "parts/stiffened_panel_02/trajectory.npz",
+      "duration_s": 33.80315789473684,
+      "weld_duration_s": 28.80315789473684,
+      "sampled_states": 400,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.012333593085370789,
+        0.028951448370382327,
+        0.1297629978943915,
+        0.10081154952377824,
+        7.289724379688778e-12,
+        0.012333593085372432
+      ],
+      "max_position_error_mm": 0.005424985470831955,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.998885441603691,
+        6.000000000001502
+      ],
+      "arc_axis_alignment_max_deg": 0.011407567127083833,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        6.331061357637765,
+        6.336107944246044
+      ],
+      "surface_travel_speed_mm_s": 6.333333333333333,
+      "process_card_speed_mm_s": 6.333333333333333,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "stiffened_panel_03",
+      "trajectory": "parts/stiffened_panel_03/trajectory.npz",
+      "duration_s": 45.516363636363636,
+      "weld_duration_s": 40.516363636363636,
+      "sampled_states": 434,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.01054000134723923,
+        0.02991075064638693,
+        0.1320177689425983,
+        0.10210701829761026,
+        4.6895820560167676e-14,
+        0.01054000134723923
+      ],
+      "max_position_error_mm": 0.005589448031269982,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.998933954389528,
+        6.000000000000872
+      ],
+      "arc_axis_alignment_max_deg": 0.01124946925392242,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        5.497802346437549,
+        5.502793451000622
+      ],
+      "surface_travel_speed_mm_s": 5.500000000000001,
+      "process_card_speed_mm_s": 5.500000000000001,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "grid_frame_00",
+      "trajectory": "parts/grid_frame_00/trajectory.npz",
+      "duration_s": 8.96,
+      "weld_duration_s": 3.960000000000001,
+      "sampled_states": 298,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        4.1971156550246757e-07,
+        0.1556408478711413,
+        0.3429271774388343,
+        0.18728651359521842,
+        1.2670238405121236e-07,
+        4.4042271163391444e-07
+      ],
+      "max_position_error_mm": 0.027682624211608848,
+      "max_orientation_error_deg": 2.091309789151873e-06,
+      "weld_gap_mm": [
+        5.9999999999824185,
+        6.000673249915698
+      ],
+      "arc_axis_alignment_max_deg": 0.011252787979716617,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        8.309873764388527,
+        8.353126194059103
+      ],
+      "surface_travel_speed_mm_s": 8.333333333333332,
+      "process_card_speed_mm_s": 8.333333333333334,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "grid_frame_01",
+      "trajectory": "parts/grid_frame_01/trajectory.npz",
+      "duration_s": 9.2,
+      "weld_duration_s": 4.199999999999998,
+      "sampled_states": 298,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        4.1969799413621455e-07,
+        0.15675928562330022,
+        0.3451180544318144,
+        0.18835895773913702,
+        1.2154403776776305e-07,
+        4.4392539422233323e-07
+      ],
+      "max_position_error_mm": 0.028046220278417786,
+      "max_orientation_error_deg": 2.091309789151873e-06,
+      "weld_gap_mm": [
+        5.999999999982332,
+        6.000739624992891
+      ],
+      "arc_axis_alignment_max_deg": 0.012795085206569202,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        8.30835783258235,
+        8.356173868794674
+      ],
+      "surface_travel_speed_mm_s": 8.333333333333332,
+      "process_card_speed_mm_s": 8.333333333333334,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "grid_frame_02",
+      "trajectory": "parts/grid_frame_02/trajectory.npz",
+      "duration_s": 8.906976744186046,
+      "weld_duration_s": 3.9069767441860463,
+      "sampled_states": 298,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        4.183099844290439e-07,
+        0.14657329659466978,
+        0.32491059234848185,
+        0.1783374744485361,
+        1.309679085181877e-07,
+        4.3561823481752526e-07
+      ],
+      "max_position_error_mm": 0.024775778153217076,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.999999999986979,
+        6.000487561390349
+      ],
+      "arc_axis_alignment_max_deg": 0.007814705154502636,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        7.150114815658875,
+        7.18212393225588
+      ],
+      "surface_travel_speed_mm_s": 7.166666666666666,
+      "process_card_speed_mm_s": 7.166666666666667,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "grid_frame_03",
+      "trajectory": "parts/grid_frame_03/trajectory.npz",
+      "duration_s": 9.325581395348838,
+      "weld_duration_s": 4.325581395348838,
+      "sampled_states": 298,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        4.0291830982752696e-07,
+        0.1482282577630989,
+        0.32958202952684035,
+        0.1813539587324936,
+        1.1045084420402292e-07,
+        4.3023459461721824e-07
+      ],
+      "max_position_error_mm": 0.02554306876041691,
+      "max_orientation_error_deg": 2.091309789151873e-06,
+      "weld_gap_mm": [
+        5.999999999979892,
+        6.000563581208719
+      ],
+      "arc_axis_alignment_max_deg": 0.009876049868593605,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        7.148459319957163,
+        7.1831895457817625
+      ],
+      "surface_travel_speed_mm_s": 7.166666666666666,
+      "process_card_speed_mm_s": 7.166666666666667,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "box_corner_00",
+      "trajectory": "parts/box_corner_00/trajectory.npz",
+      "duration_s": 23.3816,
+      "weld_duration_s": 18.3816,
+      "sampled_states": 378,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.017497736688544572,
+        0.027392644717902925,
+        0.1248505356899754,
+        0.09745789097197255,
+        1.6209256159527285e-13,
+        0.017497736688544572
+      ],
+      "max_position_error_mm": 0.005022172357044277,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.998817141411946,
+        6.0000000000001865
+      ],
+      "arc_axis_alignment_max_deg": 0.01190220876847737,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        8.330102538535966,
+        8.336867007956117
+      ],
+      "surface_travel_speed_mm_s": 8.333333333333334,
+      "process_card_speed_mm_s": 8.333333333333334,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "box_corner_01",
+      "trajectory": "parts/box_corner_01/trajectory.npz",
+      "duration_s": 23.933333333333334,
+      "weld_duration_s": 18.933333333333334,
+      "sampled_states": 368,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.015256659801941599,
+        0.02785068130610302,
+        0.12647055851985778,
+        0.09861987721384136,
+        1.376676550535194e-13,
+        0.015256659801937083
+      ],
+      "max_position_error_mm": 0.005159105138585256,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.99882642096739,
+        6.00000000000013
+      ],
+      "arc_axis_alignment_max_deg": 0.011710671639135953,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        7.4976273296290525,
+        7.5027977924106874
+      ],
+      "surface_travel_speed_mm_s": 7.500000000000001,
+      "process_card_speed_mm_s": 7.500000000000001,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "box_corner_02",
+      "trajectory": "parts/box_corner_02/trajectory.npz",
+      "duration_s": 32.98842105263158,
+      "weld_duration_s": 27.98842105263158,
+      "sampled_states": 396,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.013145757414308549,
+        0.028011972366766003,
+        0.126211708420767,
+        0.09819973605362131,
+        2.751132655021138e-12,
+        0.013145757414308
+      ],
+      "max_position_error_mm": 0.005112864954989521,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.998815405134938,
+        6.000000000000218
+      ],
+      "arc_axis_alignment_max_deg": 0.012114344145463996,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        6.330306007402693,
+        6.3363899959303795
+      ],
+      "surface_travel_speed_mm_s": 6.333333333333333,
+      "process_card_speed_mm_s": 6.333333333333333,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "box_corner_03",
+      "trajectory": "parts/box_corner_03/trajectory.npz",
+      "duration_s": 40.66909090909091,
+      "weld_duration_s": 35.66909090909091,
+      "sampled_states": 412,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.011091459011853806,
+        0.02863497890182254,
+        0.12817882898435773,
+        0.0995438500828727,
+        7.993605777301127e-14,
+        0.011091459011853325
+      ],
+      "max_position_error_mm": 0.005274052000553007,
+      "max_orientation_error_deg": 1.7075472925031877e-06,
+      "weld_gap_mm": [
+        5.998866629257232,
+        6.0000000000008695
+      ],
+      "arc_axis_alignment_max_deg": 0.01173813437406026,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        5.497524698165495,
+        5.502747979604043
+      ],
+      "surface_travel_speed_mm_s": 5.500000000000001,
+      "process_card_speed_mm_s": 5.500000000000001,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "pipe_flange_00",
+      "trajectory": "parts/pipe_flange_00/trajectory.npz",
+      "duration_s": 14.236050575364246,
+      "weld_duration_s": 9.236050575364246,
+      "sampled_states": 386,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.0391407632086458,
+        0.040298882812449005,
+        0.12947277073501517,
+        0.10049757477490262,
+        0.037945745427457336,
+        0.16674609885306513
+      ],
+      "max_position_error_mm": 0.006537850329715453,
+      "max_orientation_error_deg": 0.001310456610638246,
+      "weld_gap_mm": [
+        8.99999999999063,
+        9.005187359620058
+      ],
+      "arc_axis_alignment_max_deg": 0.027197583469316087,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        9.384147330343549,
+        9.449462053105005
+      ],
+      "surface_travel_speed_mm_s": 8.333333333333337,
+      "process_card_speed_mm_s": 8.333333333333334,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "pipe_flange_01",
+      "trajectory": "parts/pipe_flange_01/trajectory.npz",
+      "duration_s": 14.005672896613662,
+      "weld_duration_s": 9.005672896613662,
+      "sampled_states": 386,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.03729536582107039,
+        0.03838414025688322,
+        0.12981313828354102,
+        0.10090082751117446,
+        0.039056601554981106,
+        0.16816444987244708
+      ],
+      "max_position_error_mm": 0.006459118606359051,
+      "max_orientation_error_deg": 0.0012752766397699684,
+      "weld_gap_mm": [
+        5.999999999991548,
+        6.00512045331301
+      ],
+      "arc_axis_alignment_max_deg": 0.04130952308202499,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        8.213569118910506,
+        8.269237852260442
+      ],
+      "surface_travel_speed_mm_s": 7.499999999999999,
+      "process_card_speed_mm_s": 7.500000000000001,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "pipe_flange_02",
+      "trajectory": "parts/pipe_flange_02/trajectory.npz",
+      "duration_s": 20.128869094984395,
+      "weld_duration_s": 15.128869094984395,
+      "sampled_states": 386,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.025991380099745873,
+        0.0286630519753861,
+        0.12850872901262633,
+        0.09984567786301302,
+        0.02305937862095611,
+        0.10389381036268677
+      ],
+      "max_position_error_mm": 0.006610412441049136,
+      "max_orientation_error_deg": 0.0013539816418284422,
+      "weld_gap_mm": [
+        5.999999999984841,
+        6.005518669543014
+      ],
+      "arc_axis_alignment_max_deg": 0.04238847272939581,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        6.749909182951984,
+        6.798942428597945
+      ],
+      "surface_travel_speed_mm_s": 6.333333333333336,
+      "process_card_speed_mm_s": 6.333333333333333,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    },
+    {
+      "part": "pipe_flange_03",
+      "trajectory": "parts/pipe_flange_03/trajectory.npz",
+      "duration_s": 17.280463040836814,
+      "weld_duration_s": 12.280463040836812,
+      "sampled_states": 386,
+      "joint_limit_violations": 0,
+      "velocity_limit_violations": 0,
+      "max_joint_speed_rad_s": [
+        0.027349935239973592,
+        0.029517433226784462,
+        0.130689094992662,
+        0.10117166261667254,
+        0.02864150801055352,
+        0.1233205968768141
+      ],
+      "max_position_error_mm": 0.006459090991388585,
+      "max_orientation_error_deg": 0.0012752754965987645,
+      "weld_gap_mm": [
+        5.999999999991451,
+        6.005122069734827
+      ],
+      "arc_axis_alignment_max_deg": 0.041309522799696095,
+      "arc_gating_rejected_weld_states": 0,
+      "wire_tip_speed_mm_s": [
+        6.023290472267685,
+        6.064101491174482
+      ],
+      "surface_travel_speed_mm_s": 5.499999999999999,
+      "process_card_speed_mm_s": 5.500000000000001,
+      "reference_work_angle_deg": 45,
+      "reference_travel_angle_deg": 10,
+      "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+      "preserved_planning_scope": "full user robot and torch + generated solid assembly + table proxy",
+      "continuous_collision_proof": false
+    }
+  ]
+}

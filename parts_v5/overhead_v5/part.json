@@ -1,0 +1,341 @@
+{
+  "id": "overhead_v5",
+  "family": "tee_full_v5",
+  "variant": 0,
+  "label_zh": "倒装机械臂／立式高件完整角焊",
+  "source": "v7 suspended robot, normally upright high T joint",
+  "seam_definition": {
+    "kind": "line",
+    "start": [
+      0,
+      -0.02,
+      0.003
+    ],
+    "end": [
+      0,
+      0.02,
+      0.003
+    ],
+    "outward": [
+      0.7071067811865476,
+      0,
+      0.7071067811865476
+    ]
+  },
+  "seam_length_m": 0.04,
+  "seam_scope": "complete 40mm physical positive-X fillet from one free end of the upright web to the other",
+  "components": 2,
+  "component_names": [
+    "upper horizontal landing plate",
+    "upright upper stiffener web"
+  ],
+  "part_translation_m": [
+    0,
+    0,
+    0
+  ],
+  "process_card": {
+    "wire_diameter_mm": 0.9,
+    "wfs_m_min": 3.2,
+    "current_A_approx": 98.7778912163025,
+    "voltage_V": 26.0,
+    "travel_m_min": 0.36,
+    "simulation_travel_speed_m_s": 0.006,
+    "process": "Pulsed MAG / GMAW-P",
+    "transfer_mode": "pulsed",
+    "transfer_frequency_Hz": 150,
+    "shielding_gas": "92% Ar / 8% CO2",
+    "polarity": "DCEP",
+    "sim_tcp_standoff_mm": 3.0,
+    "travel_angle_applied_deg": 10.0,
+    "status": "unqualified simulation preset; no weld quality or certified WPS claim",
+    "source_url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+    "base_material": "generic low-carbon steel",
+    "thickness_m": 0.003,
+    "ctwd_status": "CAD nozzle and visible wire; contact tip not physically calibrated",
+    "ignition_start_s": 2.2,
+    "weld_start_s": 2.35,
+    "weld_end_s": 9.316666666666666,
+    "arc_end_s": 9.616666666666667,
+    "weld_duration_s": 6.966666666666667,
+    "physical_plate_thickness_m": 0.003,
+    "thermal_effective_thickness_m": 0.0045,
+    "thermal_branch_factor": 1.5,
+    "thermal_geometry_model": "V7 actual3D mother CAD, physical3mm; legacy2D fallback thickness retained separately; no liquid-flow CFD",
+    "reference_wfs_m_min": 5.0,
+    "reference_current_A": 135.0,
+    "welding_position": "upright horizontal upper T fillet, normal positive-X/+Z",
+    "overhead": false,
+    "robot_suspended": true,
+    "overhead_scope": "robot mounting is inverted; workpiece and welding position are upright; unqualified generic MAG process",
+    "process_scope": "Prescribed numerical operating point 98.777891A/26V at WFS3.2m/min; not a qualified WPS",
+    "source_printed_page": 67,
+    "pulse_peak_current_A": 290,
+    "pulse_base_current_A": 55,
+    "pulse_duty_fraction": 0.3404255319148936,
+    "pulse_scope": "prescribed waveform shape normalized to the WFS-coupled mean current; manufacturer short-circuit reference row does not qualify these pulsed settings",
+    "termination_scope": "last0.3s travel deceleration uses WFS floor0.02 and power floor0.2; continuous crater to0, final50ms burnback",
+    "metal_retention": 0.998,
+    "gaussian_heat_source_sigma_m": [
+      0.003,
+      0.0032,
+      0.0012
+    ],
+    "gaussian_heat_source_depth_center_m": 0.002,
+    "heat_source_scope": "Prescribed finite Gaussian footprint and signed centre; not fitted to measured coupons or a plasma solution",
+    "process_selection_note": "Selected using conservative actual-CAD3D enthalpy, complete-seam simultaneous parent melting and mass-conserving toe-chord surface checks; no experimental calibration or weld-quality qualification",
+    "resolved_period_current_minimum_A": 40.242845113745304,
+    "resolved_period_current_peak_A": 212.18954696338432,
+    "resolved_mean_VI_W": 3027.06382689724,
+    "pulse_parameter_convention": "pulse_peak/base_current_A define the carrier shape before mean-current normalization; resolved_period fields are actual normalized waveform values"
+  },
+  "schedule": {
+    "ignition_start_s": 2.2,
+    "weld_start_s": 2.35,
+    "weld_end_s": 9.316666666666666,
+    "arc_end_s": 9.616666666666667,
+    "retreat_start_s": 10.116666666666667,
+    "duration_s": 12.116666666666667,
+    "speed_ramp_s": 0.3,
+    "crater_duration_s": 0.3,
+    "postflow_duration_s": 0.5,
+    "phases": [
+      "approach",
+      "ignition",
+      "welding",
+      "crater",
+      "postflow",
+      "retreat",
+      "complete"
+    ],
+    "preflow_duration_s": 0.2,
+    "burnback_duration_s": 0.05
+  },
+  "closed_components": true,
+  "run_on_off_tabs": "not required for this small demonstration joint; arc initiates at exact edge, stationary crater fill at exact final edge; production tabs/WPS require design qualification",
+  "job_mode": "overhead",
+  "cell_transform": [
+    [
+      -1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0,
+      1.6
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "part_cell_transform": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      1.05
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "gravity_world_m_s2": [
+    0,
+    0,
+    -9.81
+  ],
+  "gravity_robot_base_m_s2": [
+    0,
+    0,
+    9.81
+  ],
+  "physical_mount": "only robot inverted: rigid bolted floor portal, suspended base z1.582; workpiece upright on table-supported conductive box column",
+  "mounting_scope": "geometric engineering study, not IIMT manufacturer approval, load rating, gantry FEA or gravity compensation validation",
+  "workpiece_placement": "upright normal+Z; upper T plates at world z1.05, carried by a table-standing column with clamped base; not suspended from portal",
+  "planning_support_boxes": [
+    {
+      "name": "high workpiece conductive box column",
+      "center": [
+        -0.09,
+        0,
+        0.531
+      ],
+      "size": [
+        0.08,
+        0.12,
+        1.038
+      ]
+    },
+    {
+      "name": "high workpiece bolted standing foot",
+      "center": [
+        -0.09,
+        0,
+        0.006
+      ],
+      "size": [
+        0.26,
+        0.24,
+        0.012
+      ]
+    }
+  ],
+  "holding_contract": {
+    "part_cell_transform": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        1.05
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "column_bounds_min": [
+      -0.13,
+      -0.06,
+      0.012
+    ],
+    "column_bounds_max": [
+      -0.05,
+      0.06,
+      1.05
+    ],
+    "base_foot_bounds_min": [
+      -0.22,
+      -0.12,
+      0
+    ],
+    "base_foot_bounds_max": [
+      0.04,
+      0.12,
+      0.012
+    ],
+    "keep_clear": "positive X approach side; clamps and return contact on negative-X rear side; two actual upper plates supported, not hanging"
+  },
+  "operation_semantics": "suspended robot mounting; upright high horizontal T fillet, NOT overhead/4G welding position",
+  "robot_base_transform_cell": [
+    [
+      -1.0,
+      0.0,
+      0.0,
+      0.5
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0,
+      1.582
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "planning": {
+    "status": "complete IK and full CAD / cable-knot checks passed",
+    "torch_roll_rad": 3.141592653589793,
+    "base_position_local_m": [
+      -0.5,
+      0.0,
+      0.018
+    ],
+    "robot_base_transform_cell": [
+      [
+        -1.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0,
+        1.582
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "knots": 487,
+    "continuous_collision_proof": false,
+    "program_transform_applies_to": "every robot/torch CAD link, part, weld contact and dresspack; not just camera or marker"
+  },
+  "termination_control": {
+    "deceleration_end_power_fraction": 0.2,
+    "deceleration_end_wfs_fraction": 0.02,
+    "rationale": "coordinate end-of-travel deceleration with heat and wire ramp-down; continuous crater termination, no stationary full-power tail"
+  },
+  "process_control_v7": {
+    "version": 1,
+    "end_feed_floor": 0.02,
+    "end_power_floor": 0.2,
+    "end_power_speed_exponent": 0.65,
+    "acceleration_feed_follow": true,
+    "acceleration_feed_floor": 0.1,
+    "ignition_feed_start": 0.25,
+    "ignition_feed_end": 0.1,
+    "ignition_power_start": null,
+    "scope": "prescribed programmable process envelope; not a qualified hardware synergic line or WPS"
+  }
+}

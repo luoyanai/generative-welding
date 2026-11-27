@@ -1,0 +1,79 @@
+{
+  "sources": [
+    {
+      "publisher": "Fronius",
+      "document": "Training documentation MIG/MAG welding",
+      "url": "https://www.fronius.com/~/downloads/Perfect%20Welding/Training%20Documents/PW_TD_MIG_MAG_EN.pdf",
+      "retrieved": "2026-11-04",
+      "use": "training document; not a qualified WPS",
+      "printed_page": 37
+    },
+    {
+      "publisher": "Fronius",
+      "document": "Training documentation MIG/MAG welding",
+      "url": "https://www.fronius.com/~/downloads/Perfect%20Welding/Training%20Documents/PW_TD_MIG_MAG_EN.pdf",
+      "retrieved": "2026-11-04",
+      "use": "training document; not a qualified WPS",
+      "printed_page": 52
+    },
+    {
+      "publisher": "Fronius",
+      "document": "Training documentation MIG/MAG welding",
+      "url": "https://www.fronius.com/~/downloads/Perfect%20Welding/Training%20Documents/PW_TD_MIG_MAG_EN.pdf",
+      "retrieved": "2026-11-04",
+      "use": "training document; not a qualified WPS",
+      "printed_page": 54
+    },
+    {
+      "publisher": "Fronius",
+      "document": "Training documentation MIG/MAG welding",
+      "url": "https://www.fronius.com/~/downloads/Perfect%20Welding/Training%20Documents/PW_TD_MIG_MAG_EN.pdf",
+      "retrieved": "2026-11-04",
+      "use": "training document; not a qualified WPS",
+      "printed_page": 56
+    },
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 18
+    }
+  ],
+  "what_a_package_is": "A stored characteristic for one base metal, filler, diameter and shielding gas. The power source then ties wire feed speed to voltage or to the pulse parameters. It is not a qualified WPS until a pWPS is tested and a WPQR exists.",
+  "selection_order": [
+    "process",
+    "variant such as manual, pulse synergic or LSC",
+    "filler, diameter and gas",
+    "thickness or weld size",
+    "gas timing, start, end and arc control"
+  ],
+  "synergic_outputs": [
+    "wire feed speed",
+    "average current",
+    "voltage or trim",
+    "pulse peak",
+    "pulse background",
+    "pulse time",
+    "pulse frequency"
+  ],
+  "pulse_sequence": [
+    "arc holds at background current",
+    "current rises and melts the wire end",
+    "pinch detaches one droplet",
+    "current returns to background"
+  ],
+  "named_packages_in_these_guides": [
+    "conventional GMAW-S CV",
+    "GMAW-P synergic",
+    "STT II",
+    "RapidArc",
+    "Fronius LSC",
+    "Fronius CMT",
+    "Fronius Pulse Synergic",
+    "tandem pulse with 180 degree phase shift"
+  ],
+  "missing_from_public_tables": "No numeric synergic line was published for 0.9 mm carbon-steel pulsed MAG at 5-6 m/min. Peak 320 A, background 60 A and 150 Hz on the training-field pulse cards are simulation presets, not rows from these guides."
+}

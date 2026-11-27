@@ -1,0 +1,103 @@
+{
+  "id": "corner_bracket_00",
+  "family": "corner_bracket",
+  "label_zh": "L形支架",
+  "variant": 0,
+  "split": "train",
+  "generator": "engineering-grammar constrained procedural generation, not a learned text-to-3D model",
+  "seed": 20261028,
+  "dimensions_m": {
+    "width": 0.291,
+    "length": 0.226,
+    "height": 0.142,
+    "thickness": 0.003
+  },
+  "root_gap_m": 0,
+  "component_names": [
+    "base_plate",
+    "main_web"
+  ],
+  "components": 2,
+  "closed_components": true,
+  "mesh_volume_m3": 0.0002800953599999999,
+  "seam_surface_max_distance_m": 1.3877787807814457e-17,
+  "seam_kind": "line",
+  "seam_length_m": 0.16436,
+  "seam_scope": "one selected accessible weld per generated assembly",
+  "reference_photo_folders": [
+    4,
+    5
+  ],
+  "process_card": {
+    "wire_diameter_mm": 0.9,
+    "wfs_m_min": 5.7,
+    "current_A_approx": 160,
+    "voltage_V": 21,
+    "travel_m_min": 0.5,
+    "process": "GMAW-S / MAG short-circuit transfer",
+    "base_material": "carbon/low-alloy steel generic simulation class; grade not certified",
+    "polarity": "DCEP",
+    "shielding_gas": "100% CO2",
+    "gas_flow_L_min_reference": [
+      12,
+      17
+    ],
+    "ctwd_mm_reference": 13,
+    "status": "manufacturer-guideline-derived simulation process card, NOT a qualified WPS",
+    "source_url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+    "source_printed_page": 67,
+    "joint_class": "horizontal_fillet",
+    "work_angle_reference_deg": 45,
+    "travel_angle_reference_deg": 10,
+    "torch_angle_source": "https://www.millerwelds.com/en-us/resources/knowledge-hub/mig-welding/how-to/mig-welding-tips-and-techniques-for-beginners",
+    "ctwd_application": "reference only; supplied CAD contact-tip location is uncalibrated",
+    "sim_tcp_standoff_mm": 6,
+    "preheat_interpass": "not assigned; requires certified material, restraint and qualified procedure",
+    "qualification": "pending material verification, coupon welding, inspection and process qualification",
+    "simulation_travel_speed_m_s": 0.008333333333333333,
+    "implemented_orientation": "TCP axis follows seam outward vectors; flat butt: 10 deg travel tilt; horizontal fillets and lap: zero travel tilt; grid: diagonal access direction; exact matrices in trajectory.npz",
+    "application_scope": "reference conditions for a primary seam motion task; no material-specific qualified welding procedure"
+  },
+  "robot_planning_status": "sampled collision checks passed",
+  "thermal_process_validation": false,
+  "planning": {
+    "samples": 114,
+    "checked_configurations": 227,
+    "max_ik_position_error_m": 1.199170160772165e-14,
+    "max_joint_velocity_rad_s": [
+      0.017122760707478427,
+      0.027517515107047252,
+      0.12579824069931078,
+      0.09828072559229462,
+      2.55351295663786e-13,
+      0.017122760707478427
+    ],
+    "robot_base_m": [
+      -0.5,
+      0.0,
+      0.018
+    ],
+    "torch_roll_rad": 1.5707963267948966,
+    "weld_duration_s": 19.723200000000002,
+    "collision_geometry": "full user robot and torch + generated solid assembly + table proxy",
+    "continuous_collision_proof": false,
+    "input_sha256": "5f46cf56f1e98c0186802d4d81667fa9f273944071eeeff1f4c91337cf26dc5e"
+  },
+  "assembly_bounds_m": {
+    "min": [
+      -0.14550000429153442,
+      -0.11299999803304672,
+      0.0
+    ],
+    "max": [
+      0.14550000429153442,
+      0.11299999803304672,
+      0.14499999582767487
+    ],
+    "size": [
+      0.29100000858306885,
+      0.22599999606609344,
+      0.14499999582767487
+    ]
+  }
+}

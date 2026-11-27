@@ -1,0 +1,227 @@
+{
+  "id": "tee_straight_match_v15",
+  "family": "tee_full_v5",
+  "variant": 0,
+  "label_zh": "直线角焊（匹配实拍熔池镜头）",
+  "source": "V15 independent straight-line T-joint match; original tee_weave_v5 preserved",
+  "seam_definition": {
+    "kind": "line",
+    "start": [
+      -0.045,
+      -0.02,
+      0.003
+    ],
+    "end": [
+      -0.045,
+      0.02,
+      0.003
+    ],
+    "outward": [
+      -0.7071067811865476,
+      0,
+      0.7071067811865476
+    ]
+  },
+  "seam_length_m": 0.04,
+  "seam_scope": "full physical selected joint boundary-to-boundary; closed ring exact360degrees; no missing endpoint segments",
+  "components": 2,
+  "component_names": [
+    "base plate",
+    "short upright web"
+  ],
+  "part_translation_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "positioner": null,
+  "process_card": {
+    "wire_diameter_mm": 0.9,
+    "wfs_m_min": 4.0,
+    "current_A_approx": 117.06332462481211,
+    "voltage_V": 26.0,
+    "travel_m_min": 0.5,
+    "simulation_travel_speed_m_s": 0.008333333333333333,
+    "process": "Pulsed MAG / GMAW-P",
+    "transfer_mode": "pulsed",
+    "transfer_frequency_Hz": 150,
+    "shielding_gas": "92% Ar / 8% CO2",
+    "polarity": "DCEP",
+    "sim_tcp_standoff_mm": 3.0,
+    "travel_angle_applied_deg": 10.0,
+    "status": "unqualified simulation preset; no weld quality or certified WPS claim",
+    "source_url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+    "source_printed_page": 67,
+    "base_material": "generic low-carbon steel",
+    "thickness_m": 0.003,
+    "ctwd_status": "CAD nozzle and visible wire; contact tip not physically calibrated",
+    "pulse_peak_current_A": 320,
+    "pulse_base_current_A": 60,
+    "pulse_duty_fraction": 0.34615384615384615,
+    "pulse_scope": "prescribed waveform shape normalized to the WFS-coupled mean current; manufacturer short-circuit reference row does not qualify these pulsed settings",
+    "ignition_start_s": 2.2,
+    "weld_start_s": 2.35,
+    "weld_end_s": 7.449999999999999,
+    "arc_end_s": 7.75,
+    "weld_duration_s": 5.1,
+    "physical_plate_thickness_m": 0.003,
+    "thermal_effective_thickness_m": 0.0045000000000000005,
+    "thermal_branch_factor": 1.5,
+    "thermal_geometry_model": "V7 actual3D mother CAD, physical3mm; legacy2D fallback thickness retained separately; no liquid-flow CFD",
+    "reference_wfs_m_min": 5.7,
+    "reference_current_A": 150.0,
+    "metal_retention": 0.998,
+    "gaussian_heat_source_sigma_m": [
+      0.003,
+      0.0032,
+      0.0012
+    ],
+    "gaussian_heat_source_depth_center_m": 0.001,
+    "heat_source_scope": "Prescribed finite Gaussian footprint and signed centre; not fitted to measured coupons or a plasma solution",
+    "process_selection_note": "Inherited numerical operating envelope from the selected 3D T-joint; robot trajectory and actual-CAD enthalpy/phase history recomputed for straight travel. Not an experimentally calibrated or qualified hardware WPS.",
+    "control_scope": "Prescribed thermal-power and retained-wire-mass boundaries only; no electrode burnoff, arc-length feedback or power-source/WFS/arc stability closed loop is solved. Low terminal WFS with separately maintained heat is not a qualified stable hardware WPS.",
+    "process_scope": "Prescribed numerical operating point 117.06332A/26V at WFS4m/min; not a qualified WPS",
+    "termination_scope": "last0.3s travel deceleration uses WFS floor0.02 and power floor0.8; continuous crater to0, final50ms burnback",
+    "resolved_period_current_minimum_A": 46.82532896610593,
+    "resolved_period_current_peak_A": 249.7350878192316,
+    "resolved_mean_VI_W": 3588.1965980531363,
+    "pulse_parameter_convention": "pulse_peak/base_current_A define the carrier shape before mean-current normalization; resolved_period fields are actual normalized waveform values",
+    "hot_start_nominal_mean_current_A": 117.06332462481211,
+    "hot_start_maximum_mean_current_A": 175.59498693721815,
+    "hot_start_maximum_instantaneous_current_A": 374.6026317288474,
+    "hot_start_scope": "Current-amplitude boost for0.45s from ignition, smooth to cruise; unchanged voltage waveform; same multiplier in thermalVI and displayed current; WFS/path/time unchanged",
+    "path_scope": "Straight seam; transverse heat-source displacement is identically zero"
+  },
+  "schedule": {
+    "ignition_start_s": 2.2,
+    "weld_start_s": 2.35,
+    "weld_end_s": 7.449999999999999,
+    "arc_end_s": 7.75,
+    "retreat_start_s": 8.25,
+    "duration_s": 10.25,
+    "speed_ramp_s": 0.3,
+    "crater_duration_s": 0.3,
+    "postflow_duration_s": 0.5,
+    "phases": [
+      "approach",
+      "ignition",
+      "welding",
+      "crater",
+      "postflow",
+      "retreat",
+      "complete"
+    ],
+    "preflow_duration_s": 0.2,
+    "burnback_duration_s": 0.05
+  },
+  "closed_components": true,
+  "run_on_off_tabs": "not required for this small demonstration joint; arc initiates at exact edge, stationary crater fill at exact final edge; production tabs/WPS require design qualification",
+  "cell_transform": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "weave": null,
+  "job_mode": "straight_fillet",
+  "robot_base_transform_cell": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      -0.5
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.018
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "process_control_v7": {
+    "version": 1,
+    "end_feed_floor": 0.02,
+    "end_power_floor": 0.8,
+    "end_power_speed_exponent": 0.65,
+    "acceleration_feed_follow": true,
+    "acceleration_feed_floor": 0.1,
+    "ignition_feed_start": 0.25,
+    "ignition_feed_end": 0.1,
+    "ignition_power_start": 1.0,
+    "scope": "prescribed programmable process envelope; not a qualified hardware synergic line or WPS",
+    "hot_start_power_fraction": 1.5,
+    "hot_start_duration_s": 0.45,
+    "maximum_power_fraction": 1.5,
+    "control_limitations": "Prescribed thermal-power and retained-wire-mass boundaries only; no electrode burnoff, arc-length feedback or power-source/WFS/arc stability closed loop is solved. Low terminal WFS with separately maintained heat is not a qualified stable hardware WPS."
+  },
+  "planning": {
+    "status": "complete IK and full CAD / cable-knot checks passed",
+    "torch_roll_rad": 0.0,
+    "base_position_local_m": [
+      -0.5,
+      0.0,
+      0.018
+    ],
+    "robot_base_transform_cell": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -0.5
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.018
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "knots": 412,
+    "continuous_collision_proof": false,
+    "program_transform_applies_to": "every robot/torch CAD link, part, weld contact and dresspack; not just camera or marker"
+  }
+}

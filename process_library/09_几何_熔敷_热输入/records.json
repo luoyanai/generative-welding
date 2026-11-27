@@ -1,0 +1,92 @@
+{
+  "sources": [
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 16
+    },
+    {
+      "publisher": "The Lincoln Electric Company",
+      "document": "Gas Metal Arc Welding Guide",
+      "document_id": "C4200",
+      "url": "https://ch-delivery.lincolnelectric.com/api/public/content/3966f03d7d874608a20d73baf0795626?v=f6ebcd4e",
+      "retrieved": "2026-11-04",
+      "use": "manufacturer starting guideline; not a qualified WPS",
+      "printed_page": 17
+    },
+    {
+      "publisher": "Fronius",
+      "document": "Training documentation MIG/MAG welding",
+      "url": "https://www.fronius.com/~/downloads/Perfect%20Welding/Training%20Documents/PW_TD_MIG_MAG_EN.pdf",
+      "retrieved": "2026-11-04",
+      "use": "training document; not a qualified WPS",
+      "printed_page": 51
+    },
+    {
+      "publisher": "TWI",
+      "document": "Job Knowledge: MIG welding",
+      "url": "https://www.twi-global.com/technical-knowledge/job-knowledge/mig-welding-004",
+      "retrieved": "2026-11-04",
+      "use": "public technical summary; not a qualified WPS",
+      "printed_page": null
+    }
+  ],
+  "ctwd_mm": {
+    "short_circuit_electrode_extension": [
+      10,
+      12
+    ],
+    "short_circuit_table_ctwd": 13,
+    "spray_or_pulse_electrode_extension": [
+      19,
+      25
+    ],
+    "spray_or_pulse_table_ctwd": [
+      16,
+      19
+    ],
+    "fronius_low_current": [
+      10,
+      15
+    ],
+    "fronius_high_current": [
+      15,
+      20
+    ],
+    "longer_ctwd": "current falls, penetration falls, spatter rises",
+    "shorter_ctwd": "current rises, penetration rises, contact tip runs hotter"
+  },
+  "deposition_rate_lb_per_h": {
+    "steel_and_stainless": "13.1 * diameter_in^2 * wfs_in_per_min * deposition_efficiency",
+    "aluminum": "4.32 * diameter_in^2 * wfs_in_per_min * deposition_efficiency",
+    "melt_off": "same formula with deposition_efficiency removed"
+  },
+  "arc_energy": {
+    "formula_J_per_mm": "voltage_V * current_A / (travel_m_min / 60) / 1000",
+    "thermal_efficiency": "These guides do not publish a single arc efficiency. The 0.78 used by thermal_process_v5 is a model assumption, not a figure from these tables.",
+    "example_3mm_short_circuit": {
+      "inputs": "21 V, 160 A, 0.50 m/min",
+      "arc_energy_J_per_mm": 403.2,
+      "if_eta_0p78_J_per_mm": 314.5
+    }
+  },
+  "gas_flow_rule_of_thumb": {
+    "fronius": "litres per minute about equal to wire diameter in millimetres times 10. A 1.2 mm wire is given as 12 L/min.",
+    "lincoln_short_circuit": "12-17 L/min",
+    "depends_on": [
+      "nozzle diameter",
+      "standoff",
+      "arc type",
+      "draft",
+      "joint"
+    ]
+  },
+  "inductance_short_circuit": {
+    "small": "more spatter, coarse ripples, fast ignition, many short circuits",
+    "large": "less spatter, fine ripples, delayed ignition, fewer short circuits"
+  }
+}
